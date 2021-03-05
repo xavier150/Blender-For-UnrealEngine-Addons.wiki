@@ -1,4 +1,3 @@
-# Prepare assets to export
 We will see how to prepare the assets to export.
 
 1. Open the Tool panel in 3D View (T), enlarge it, open Unreal engine 4 main panel and go to the Object Properties panel.
@@ -185,5 +184,3 @@ Now we can export all assets.
 	- At each new export the old files will be overwritten.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocConsoleLog.jpg">
 4. The files are placed by default at the location of the blender(.blend) file in the folder ExportedFbx.
-
-   - [Potential Error with Blender export to Unreal](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/Potential%20Error%20with%20Blender%20export%20to%20Unreal.md)
