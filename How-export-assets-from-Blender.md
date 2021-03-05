@@ -1,3 +1,5 @@
+# Prepare assets to export
+
 We will see how to prepare the assets to export.
 
 1. Open the Tool panel in 3D View (T), enlarge it, open Unreal engine 4 main panel and go to the Object Properties panel.
