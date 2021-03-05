@@ -12,7 +12,7 @@ A files with modular parts for show how export assets.
 # Car scene with sequencer
 A files a car scene for test sequencer.
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_CarScene.gif">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_CarScene_preview.gif">
 
 - Download: [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_CarScene.blend)
 - Video: [Soon]
