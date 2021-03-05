@@ -23,7 +23,6 @@ A file with a city scene for test collections.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_Collections_preview.jpg">
 
 - Download: [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_Collections.blend)
-- Video: [Soon]
 
 # Other
 
