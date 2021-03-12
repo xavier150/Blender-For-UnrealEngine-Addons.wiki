@@ -1,3 +1,7 @@
+# Videos
+- [How Import Blender assets to Unreal Engine](https://youtu.be/2ehb2Ih3Nbg)
+- [How Import Blender camera to Unreal Sequencer](https://youtu.be/Xx_9MQu2EkM)
+
 # Prepare assets to export
 
 We will see how to prepare the assets to export.
