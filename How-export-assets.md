@@ -26,6 +26,7 @@ Exporting with collection will only export your collection like a StaticMesh.
 3. In the export panel click on the Export for UnrealEngine 4 button.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocExportCollection.jpg">
+
 Example file: [City parts in collections](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files#city-parts-in-collections)
 
 
