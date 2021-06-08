@@ -12,7 +12,7 @@ We will see how to prepare the assets to export.
 |Value|Description|
 |---|---|
 |Export recursive |Export self object and all children|
-|Auto|Exports only if one of the parents is "Export recursive".|
+|Auto|Export with the parent if the parents is "Export recursive".|
 |Not exported|Will never export.|
 
 2. Select the asset you want to export and set the Export type property to "Export recursive". Now repeat the task for all the objects you want to export:
