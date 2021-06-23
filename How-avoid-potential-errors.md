@@ -8,14 +8,16 @@ This doc is just a list of potential error with explanations. In progress...
 # Multiple Root Bones
 
 Unreal Engine support only one root bone in a Skeletal Mesh.
-
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_MultipleRootBones.png" width="500">
-
 If the armature is not named "Armature" Unreal Engine will create a new root bone. This is wrong because the root bone will have a scale of 100 and this produce physics errors.
 
 Note: With my addon all skeletal mesh are exported with the name "Armature" for avoid physics errors. You can change this in Addon preferences.
 
+More info here: [Skeleton & Root bone](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets#skeleton--root-bone)
+
+
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_MultipleRootBones.png" width="900">
+
 # Bendy Bone
-Bendy bones are not supported by Unreal Engine, so that better to disable it if you want the same animation preview in Unreal and blender.
+Bendy bones are not supported by Unreal Engine, so that better to disable it if you want the same animation in Unreal Engine and blender.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_BendyBone.gif" width="500">
