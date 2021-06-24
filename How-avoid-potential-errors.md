@@ -10,6 +10,8 @@ This doc is just a list of potential error with explanations. In progress...
 Unreal Engine support only one root bone in a Skeletal Mesh.
 If the armature is not named "Armature" Unreal Engine will create a new root bone. This is wrong because the root bone will have a scale of 100 and this produce physics errors.
 
+For fix the multiple root bones: Add a new bone to the Armature and name it "Root" then attach the other root bones to the new bone.
+
 Note: With my addon all skeletal mesh are exported with the name "Armature" for avoid physics errors. You can change this in Addon preferences.
 
 More info here: [Skeleton & Root bone](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets#skeleton--root-bone)
