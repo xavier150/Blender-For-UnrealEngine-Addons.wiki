@@ -150,9 +150,11 @@ This value will then be used to calculate the lightmap taking into account the s
 
 
 # Skeleton & Root bone
-Blender exports the armature like a root bone. To remove this bone check the box "Remove root bone" in Addon Preferences.
-If you don't want to remove it you can set the desired root bone name. If the name used is "Armature", Unreal Engine will remove the root bone. You can set the root bone scale too.
-If you modify this you will have to import the animation.
+By default Blender exports the armature like a root bone. To remove this armature root bone Uncheck the box "Add root bone" in Addon Preferences.
+(Done by default with my addon)
+
+If you want add a custom root bone it you can set the desired root bone name. If the name used is "Armature", Unreal Engine will remove the root bone. You can set the root bone scale too.
+If you modify this you will have to reimport the animation.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocSkeletonTree.jpg">
 
@@ -160,7 +162,7 @@ Sine v0.2.7 the addon are adapted to the all workflows. You can work with Unreal
 
 This is automatically managed by the addon but if you need you can choose the how the rig need be scaled at the export.
 
-Note: To optimize export time and avoid problems I recommend using unit scale at 0.01
+Note: To optimize export time and avoid physics problems I recommend using unit scale at 0.01.
 
 # Modular skeletal mesh
 In the case you need to export several skeletal mesh with the same Skeleton you will have to export earch skeletal mesh with a new armature in Blender.
