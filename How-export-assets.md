@@ -59,7 +59,9 @@ It possible to create collisions (StaticMesh) and sockets (Static/SkeletalMesh) 
 Note: The addon will export the socket with +90 degrees on X. You have an option for this in addon preferences
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocSocket90degrees.jpg">
 
-Note2: (For next update) Blender not allowing you to have multiple objects having the same name. If you need multiple objects with the same socketnames you can set a custom name used at export in Collisions and Sockets panel.
+Note2: Blender not allowing you to have multiple objects having the same name. If you need multiple objects with the same socketnames you can set a custom name used at export in Collisions and Sockets panel.
+
+About sockets in Skeletal Mesh you need create the sockets in Unreal Engine. My addon will set the transforms at the reimport.
 
 # Level of details
 This works only on StaticMesh with importing.
