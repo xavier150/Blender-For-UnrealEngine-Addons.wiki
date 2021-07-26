@@ -57,11 +57,17 @@ It possible to create collisions (StaticMesh) and sockets (Static/SkeletalMesh) 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollision.jpg">
 
 The addon will export the socket with +90 degrees on X. You have an option for this in addon preferences
+
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocSocket90degrees.jpg">
 
 Blender not allowing you to have multiple objects having the same name. If you need multiple objects with the same socketnames you can set a custom name used at export in Collisions and Sockets panel.
 
-About sockets in Skeletal Mesh you need create the sockets in Unreal Engine and set the value with hand from AdditionalTrack.json exported at the same location of the fbx file. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
+For Skeletal Mesh sockets you can use the generate copy / paste in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
+And paste directly in your skeletal mesh.
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCopySkeletalMeshSocket.png"> 
+For the moment it is not possible to import the sockets directly with the Skeletal Mesh so you need use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
+
+
 
 # Level of details
 This works only on StaticMesh with importing.
