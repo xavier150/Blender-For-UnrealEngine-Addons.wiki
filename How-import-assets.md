@@ -51,4 +51,3 @@ It is possible to import complete sequence from blender to unreal with camera cu
 	- So you can manage your assets in a sequencer and keep another sequencer to override for your cameras.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocSequencerScript.jpg">
-Example video: https://youtu.be/0PQlN-y2h2Q
