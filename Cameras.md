@@ -20,3 +20,9 @@ It is possible to import complete sequence from blender to unreal with camera cu
 	- So you can manage your assets in a sequencer and keep another sequencer to override for your cameras.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocSequencerScript.jpg">
+
+To optimize the export time, there is an option for bake only the frames in the visible cuts.
+
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/CamerasDocBakeOnlyVisibleCutsOffOn.jpg" width="980">
+
+This is done by default but can be disabled in the addon preferences. Camera -> Bake Only Visible Cuts
