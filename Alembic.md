@@ -21,5 +21,6 @@ Alembic example:
 # Note
 
 Nice to see about Alembic animation:
-Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
-Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
+
+- Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
+- Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
