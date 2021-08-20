@@ -22,5 +22,6 @@ Alembic example:
 
 Nice to see about Alembic animation:
 
+Currently the Alembic does not work well under Unreal Engine 5 
 - Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
 - Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
