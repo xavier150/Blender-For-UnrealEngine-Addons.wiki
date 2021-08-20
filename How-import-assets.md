@@ -6,7 +6,7 @@ Depending on the object type, the import parameters are not the same.
 - For animations assets untick Import Mesh and select you Skeleton in Skeleton.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocParametersByType.jpg">
 
-New page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
+About alembic animation see the new page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
 
 # Use Unreal python impôrt scripts
 2. In Unreal enable Pyton Editor Script Plugin, Editor Scripting Utilities and Sequencer Scripting.
