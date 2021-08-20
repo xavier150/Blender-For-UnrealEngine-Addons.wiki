@@ -6,15 +6,7 @@ Depending on the object type, the import parameters are not the same.
 - For animations assets untick Import Mesh and select you Skeleton in Skeleton.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocParametersByType.jpg">
 
-- For Alembic animations assets tick Merge Meshes.
-- Set ImportType to Skeletal.
-- Set FlipU to False and FlipV to True.
-- Set Scale to 100,-100,100 (xyz).
-- Set Rotation to 90,0,0 (xyz).<br>
-Note: Alembic export and import can take a lot of time.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocParametersByType2.jpg">
-Alembic example:
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocAlembicExample.gif">
+New page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
 
 # Use Unreal python impôrt scripts
 2. In Unreal enable Pyton Editor Script Plugin, Editor Scripting Utilities and Sequencer Scripting.
