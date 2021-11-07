@@ -23,3 +23,12 @@ More info here: [Skeleton & Root bone](https://github.com/xavier150/Blender-For-
 Bendy bones are not supported by Unreal Engine, so that better to disable it if you want the same animation in Unreal Engine and blender.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_BendyBone.gif" width="500">
+
+# Armature Child With Bone Parent
+If you use Parent Bone to parent your mesh to your armature the export will be wrong.
+
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
+
+More info:
+- https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html
+- https://www.youtube.com/watch?v=dKZrzG5r13g
