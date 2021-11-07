@@ -26,8 +26,8 @@ Bendy bones are not supported by Unreal Engine, so that better to disable it if 
 
 # Armature Child With Bone Parent
 If you use Parent Bone to parent your mesh to your armature the export will be wrong.
-
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
+Unreal Engine use the vertex groups. You need use vertex groups for parent your mesh.
 
 More info:
 - https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html
