@@ -2,6 +2,10 @@
 - [How Import Blender assets to Unreal Engine](https://youtu.be/2ehb2Ih3Nbg)
 - [How Import Blender camera to Unreal Sequencer](https://youtu.be/Xx_9MQu2EkM)
 
+# Import Blender camera to Unreal with copy/paste
+![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
+
+
 # Import Blender camera to Unreal Sequencer with python
 It is possible to import complete sequence from blender to unreal with camera cut management and animations on special tracks like FOV (FocalLength), Aperture (F-stop), and Focus Distance. The Camera cuts are generated with Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
 
