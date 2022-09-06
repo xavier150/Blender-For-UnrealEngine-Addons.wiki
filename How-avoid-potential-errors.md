@@ -24,6 +24,11 @@ Bendy bones are not supported by Unreal Engine, so that better to disable it if 
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_BendyBone.gif" width="500">
 
+# Non Relative Scale 
+In Unreal Engine you can't do extremes scaling like zero scale or non relative scale.  
+![NonRelativeScaleBreakInUE](https://user-images.githubusercontent.com/7216958/188718562-dc6f86ed-be66-447c-95ad-d47439619654.gif)
+
+
 # Armature Child With Bone Parent
 If you use Parent Bone to parent your mesh to your armature the import will fail. Unreal Engine use the vertex groups so you need use vertex groups for parent your mesh.
 
