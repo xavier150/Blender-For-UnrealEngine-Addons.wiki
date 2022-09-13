@@ -43,31 +43,9 @@ How to import assets in Unreal Engine [Doc](https://github.com/xavier150/Blender
 
 
 # Collisions and Sockets 
-It possible to create collisions (StaticMesh) and sockets (Static/SkeletalMesh) for your Assets directly in blender.
 
-1. Create a new mesh, it will be your collider shape (For a socket create a Empty object). 
-	- An asset can contain multiple collider shapes but each collider must use a different object.
-2. Select your collider Shape(s) or Empty(s) and at the end select the owner object.
-	- For the SkeletalMesh select the Empty(s) then the owner bone in PoseMode.
-3. Open Collisions and Sockets panel and click on the appropriate button to convert the selection to either collider or socket (Converted collider are green are now the child of the asset). 
-	- About StaticMeshes: [collision docs](https://docs.unrealengine.com/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#collision). [Socket doc](https://docs.unrealengine.com/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#sockets).
-	- If you want to create a capsule use 2 sphere in a same object. <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollisionCapsule.gif">
-	- If a "Not exported" child contains a collider, the collider will not be exported as the child.
-	- If you change the name of the object that contains the collider you will need to click on the Check potential errors button to update hierarchy name of all the colliders.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollision.jpg">
-
-The addon will export the socket with +90 degrees on X. You have an option for this in addon preferences
-
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocSocket90degrees.jpg">
-
-Blender not allowing you to have multiple objects having the same name. If you need multiple objects with the same socketnames you can set a custom name used at export in Collisions and Sockets panel.
-
-For Skeletal Mesh sockets you can use the generate copy / paste in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
-And paste directly in your skeletal mesh.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCopySkeletalMeshSocket.png"> 
-For the moment it is not possible to import the sockets directly with the Skeletal Mesh so you need use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
-
-
+See the doc about [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)  
+See the doc about [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
 
 # Level of details
 This works only on StaticMesh with importing.
