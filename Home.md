@@ -10,6 +10,8 @@ It includes a error checker to prevent potential problems and generate python sc
 # Pages
 - [How export assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets)
 - [How import assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-import-assets)
+- [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
+- [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
 - [Alembic](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
 - [How avoid potential errors](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-avoid-potential-errors)
