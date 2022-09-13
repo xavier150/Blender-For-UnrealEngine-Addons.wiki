@@ -12,3 +12,5 @@ It possible to create collisions (StaticMesh) for your Assets directly in blende
 	- If a "Not exported" child contains a collider, the collider will not be exported as the child.
 	- If you change the name of the object that contains the collider you will need to click on the Check potential errors button to update hierarchy name of all the colliders and sockets.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollision.jpg">
+
+# Collisions
