@@ -155,12 +155,6 @@ Them in Unreal after export just remplace the skeletal asset of the modular part
 You will not need to redo this manipulation when you have to reimport the skeletal mesh.
 I plan to make an option to simplify this and have to export a single armature with the all sets.
 
-# UV
-You can correct extreme UV for better quality in Unreal Engine.
-This is useful if you use UVProject Modifier in Blender.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocUVcorrected.jpg">
-
-
 # Nomenclature 
 The nomenclature is by default defined in correlation with the Unreal Engine Pipeline but you can change it if you use another pipeline.
 By default all assets are exported to the location of the blender(.blend) which can be changed if you want. 
