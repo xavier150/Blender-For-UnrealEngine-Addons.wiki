@@ -1,0 +1,4 @@
+# Vertex Color
+Unreal suport only one Vertex Color per mesh. With my addon you can choose the vertex color to use and use a custom color.
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocVertexColor.jpg">
+Video: https://youtu.be/ef5UYbgptSc
