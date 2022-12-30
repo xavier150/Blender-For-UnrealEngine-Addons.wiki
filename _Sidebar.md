@@ -7,6 +7,7 @@
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
 - [Animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Animations)
 - [Alembic animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
+- [Export collection like a StaticMesh](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-collection-like-a-StaticMesh)
 
 ### ...
 - [How export assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets)
