@@ -1,5 +1,9 @@
 Welcome to the Blender-For-UnrealEngine-Addons wiki!
 
+# Videos
+- [How Import Blender assets to Unreal Engine](https://youtu.be/2ehb2Ih3Nbg)
+- [How Import Blender camera to Unreal Sequencer](https://youtu.be/Xx_9MQu2EkM)
+
 # How it works and Documentation
 Working on object packs for Unreal Engine 4 can be tedious with Blender. That's why I created the Add-on: "Blender for UnrealEngine". It simplifies the method of exporting from Blender to Unreal Engine 4 by allowing you to export all the assets of a scene at the same time. It even automatically distributes them in a proper tree structure in correlation with the Unreal Engine 4 pipeline!
 
