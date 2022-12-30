@@ -22,51 +22,6 @@ About UnrealEnginePython: https://github.com/20tab/UnrealEnginePython </br>
 How to import assets in Unreal Engine [Doc](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/How%20import%20assets%20from%20Blender%20to%20Unreal.md)
 
 
-
-
-# Animations
-It is of course possible to export animations with your skeletal. You can use the Action Editor in the Dope Sheet window to have multiple animations in one scene or use the NonLinearAnimation.
-
-For the Action:
-1. Select your SkeletalMesh and open the Animation Properties panel (Do not forget to set the Armature as Export recursive).
-2. Inside the Dope Sheet window select Action Editor mode and create your animations on actions ( /!\ Don't forget to use fake user to not lose your animation ! )
-	- You can use driver for the Morph Target.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocAction.jpg"> 
-
-3. In the Animation panel Properties you can set the animations property of your skeletal mesh like Animation time, Quality, and select the animations to export. 
-
-
-
-Note if your animation is not a cycle set 'Offset at start frame' on 0
-'Offset at start frame' are set on 1 by default because in the animation cycles, unreal will play the first and the last frame so twice the same.
-
-
-With a offset of 0 in Unreal I have this:
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocActionOffsetCycle0.gif">
-
-With a offset of 1 in Unreal I have this:
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocActionOffsetCycle1.gif"> 
-
-
-For the NLA:
-1. Select your SkeletalMesh and open Animation Properties panel (Do not forget to set the Armature as "Export recursive")
-2. In Animation panel Properties you can set the animations property of your skeletal mesh like Animation time, Quality.
-3. If you just want the NLAnimation set Action to export as Not exported and check the box Export Nla with your desired name.
-
-# Export animation with Proxys
-If you want export the animations of a Skeletal Mesh with Proxys you should set 'Export recursive' on the proxy.
-Tick 'The armature is a Proxy ?' and select the child proxy.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocActionWithProxyV2.jpg"> 
-
-For importing animations with import script Blender For Unreal Engine Need know the skeleton name in Ue4. 
-This is detected automatically but for the proxy since the armature don't have the same name it will have to be defined manually.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocSkeletonName.jpg"> 
-
-
-
-# Alembic animation
-New page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
-
 # Change export transform
 You can set specific transform options at export in the Advanced object properties panel. Example video: https://youtu.be/rbW5NcyNoK0
 
