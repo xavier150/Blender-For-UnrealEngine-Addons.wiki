@@ -5,7 +5,9 @@
 - [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)
 - [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
-- [Alembic](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
+- [Animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Animations)
+- [Alembic animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
+
 ### ...
 - [How export assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets)
 - [How import assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-import-assets)
