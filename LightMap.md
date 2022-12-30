@@ -1,0 +1,10 @@
+# LightMap
+You can specify how the light map resolution will be generated
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocLightMapType.jpg">
+- Default: Has no effect on light maps
+- Custom map: Set the custom light map resolution
+- surface Area: Set light map resolution depending on the surface Area
+
+With surface area you need click first on "Calculate surface area" button.
+This will calculate the object with all modifiers for update the calculated surface of the object.
+This value will then be used to calculate the lightmap taking into account the size of the object and your desired settings.
