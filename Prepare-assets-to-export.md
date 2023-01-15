@@ -19,3 +19,8 @@ We will see how to prepare the assets to export.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocScreen2.jpg">
 
 3. In the export panel click on the Export for UnrealEngine 4 button.
+
+Note since v0.4.0 you can now export skeletal mesh that use Armature modifier or Armature constraint.
+![image](https://user-images.githubusercontent.com/7216958/212563661-47150755-dcc8-4f32-9bce-42ff1a5b9cce.png)
+![image](https://user-images.githubusercontent.com/7216958/212563684-6291c123-31f3-4aa8-87d4-e8efe79a5c0b.png)
+
