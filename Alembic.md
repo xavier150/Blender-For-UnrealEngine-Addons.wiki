@@ -13,7 +13,9 @@ Alembic export and import can take a lot of time.
 ![image](https://user-images.githubusercontent.com/7216958/216166543-792bc282-6ca6-489a-991a-d29c0babfd80.png)
 
 To avoid visibility issue you can create an Physics Asset.
-- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign
+- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
+![image](https://user-images.githubusercontent.com/7216958/216168305-9b6624ed-02b6-4bf1-b8d0-3af56906c7b8.png)
+
 
 # Import Alembic assets in Unreal engine without Python
 
@@ -26,6 +28,10 @@ Note: Alembic export and import can take a lot of time.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocParametersByType2.jpg">
 Alembic example:
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocAlembicExample.gif">
+
+To avoid visibility issue you can create an Physics Asset.
+- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
+![image](https://user-images.githubusercontent.com/7216958/216168305-9b6624ed-02b6-4bf1-b8d0-3af56906c7b8.png)
 
 # Note
 
