@@ -35,8 +35,9 @@ To avoid visibility issue you can create an Physics Asset.
 
 # Note
 
-Nice to see about Alembic animation:
+You can try with the Exemple File: AssetsExample_Alembic.blend
+-> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files
 
-Currently the Alembic does not work well under Unreal Engine 5 
+Nice to see about Alembic animation:
 - Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
 - Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
