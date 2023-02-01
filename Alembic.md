@@ -6,7 +6,16 @@ Alembic export and import can take a lot of time.
 4. Don't forget to check the box Alembic animation(s) in Asset types to export. Make sure that the animation was played at least once for baked cache. You can also use the command "bpy.ops.ptcache.bake_all()" to bake the physics. 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocAlembic.jpg">
 
-# Import Alembic assets in Unreal engine
+# Import Alembic assets in Unreal engine using Python
+- After export Alembic copy the Import Script.  
+![image](https://user-images.githubusercontent.com/7216958/216161521-8e6a27bb-f55f-4964-a45c-56d26049d660.png)
+- Paste and run it in Unreal Engine.  
+![image](https://user-images.githubusercontent.com/7216958/216166543-792bc282-6ca6-489a-991a-d29c0babfd80.png)
+
+To avoid visibility issue you can create an Physics Asset.
+- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign
+
+# Import Alembic assets in Unreal engine without Python
 
 - For Alembic animations assets tick Merge Meshes.
 - Set ImportType to Skeletal.
