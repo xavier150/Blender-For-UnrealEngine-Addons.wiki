@@ -25,6 +25,12 @@ A file with a city scene for test collections.
 
 - Download: [AssetsExample_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_Collections.blend)
 
+# Alembic car and camera sequencer
+A car hit physical objects and exported using Alembic.
+![AlembicExportForUnrealEngine_Gif](https://user-images.githubusercontent.com/7216958/216207412-10a327d6-4614-4cd4-9395-e8a8795405d6.gif)
+- Download: [AssetsExample_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_Alembic.blend)
+
+
 # Other
 
 You can found other files in [Examples Folders](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/tree/master/docs/Examples)
