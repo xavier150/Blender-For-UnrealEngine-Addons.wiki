@@ -37,6 +37,8 @@ To avoid visibility issue you can create an Physics Asset.
 
 You can try with the Exemple File: AssetsExample_Alembic.blend
 -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files
+![AlembicExportForUnrealEngine_Gif](https://user-images.githubusercontent.com/7216958/216207412-10a327d6-4614-4cd4-9395-e8a8795405d6.gif)
+
 
 Nice to see about Alembic animation:
 - Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
