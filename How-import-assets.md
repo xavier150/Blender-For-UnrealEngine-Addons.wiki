@@ -8,7 +8,7 @@ Depending on the object type, the import parameters are not the same.
 
 About alembic animation see the new page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
 
-# Use Unreal python impôrt scripts
+# Use Unreal python import scripts
 2. In Unreal enable Pyton Editor Script Plugin, Editor Scripting Utilities and Sequencer Scripting.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocVaniaPython.jpg">
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocVaniaPythonUseCmd.jpg">
