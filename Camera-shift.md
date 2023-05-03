@@ -22,3 +22,24 @@ Now all you have to do is reproduce the effect in Unreal Engine with a process m
 Here the result:  
 ![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
 Note: Since the post process will literally zoom you will have to render with a higher resolution so as not to lose definition.
+
+## Math part
+
+If you want to have perfect precision you will have to do a little math, here is what I did in my case.
+Property in my old camera: 
+- Focal_Length: 34.8119 mm 
+- Shift_X: -0.189763
+- Shift_Y: -0.201715
+- Video_Ratio: 16/9 = 1.7777
+
+Property in my new camera: 
+- Focal_Length: 20.272 mm
+- Shift_X: 0.0
+- Shift_Y: 0.0
+- Video_Ratio: 16/9 = 1.7777
+
+The value I need set in my post process material:
+Scale = 1.7172 = 34.8119 / 20.272
+Shift_X = -0.1104 = 0.5823*-0.189763
+Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777
+
