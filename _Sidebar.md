@@ -1,6 +1,7 @@
 - [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
 -----------------------------
-- [Prepare assets to export](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Prepare-assets-to-export)
+- [How Export](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-Export)
+- [Prepare Assets To Export](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Prepare-assets-to-export)
 - [Level of details](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Level-of-details)
 - [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)
 - [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
