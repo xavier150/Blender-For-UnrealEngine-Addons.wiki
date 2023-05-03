@@ -13,11 +13,10 @@ That said, there are still ways to reproduce this effect in Unreal Engine.
 
 Now all you have to do is reproduce the effect in Unreal Engine with a process material.
 - Create this material  
-![image](https://user-images.githubusercontent.com/7216958/235903220-70d6d0c8-a890-45eb-95a7-4dd87503aa5d.png)
+![image](https://user-images.githubusercontent.com/7216958/235920297-a084039c-c11a-4b16-ad3e-1e831f0c64a7.png)
 - Create an instance that you apply to your camera post process.  
 ![image](https://user-images.githubusercontent.com/7216958/235903659-f323e838-a350-4ac9-b8ee-312c55bdaedf.png)
-- And now set the material instance propertys to replicate the shift effect.  
-![image](https://user-images.githubusercontent.com/7216958/235910015-35d0e2ce-ba55-437e-80eb-659caeeb0d00.png)
+- And now set the material instance propertys to replicate the shift effect.
 
 Here the result:  
 ![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
@@ -41,5 +40,7 @@ Property in my new camera:
 The value I need set in my post process material:
 - Scale = 1.7172 = 34.8119 / 20.272
 - Shift_X = -0.1104 = 0.5823*-0.189763
-- Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777
+- Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777  
+
+![image](https://user-images.githubusercontent.com/7216958/235918897-6e7b569c-d04d-420e-9ab0-b7899831dced.png)
 
