@@ -39,7 +39,7 @@ Property in my new camera:
 - Video_Ratio: 16/9 = 1.7777
 
 The value I need set in my post process material:
-Scale = 1.7172 = 34.8119 / 20.272
-Shift_X = -0.1104 = 0.5823*-0.189763
-Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777
+- Scale = 1.7172 = 34.8119 / 20.272
+- Shift_X = -0.1104 = 0.5823*-0.189763
+- Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777
 
