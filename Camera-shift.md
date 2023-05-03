@@ -19,7 +19,6 @@ Now all you have to do is reproduce the effect in Unreal Engine with a process m
 - And now set the material instance propertys to replicate the shift effect.  
 ![image](https://user-images.githubusercontent.com/7216958/235910015-35d0e2ce-ba55-437e-80eb-659caeeb0d00.png)
 
-Here the result:
-
-
-
+Here the result:  
+![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
+Note: Since the post process will literally zoom you will have to render with a higher resolution so as not to lose definition.
