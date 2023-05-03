@@ -5,7 +5,7 @@
 - [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)
 - [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
-- [Camera Shift](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/CameraShift)
+- [Camera Shift](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Camera-Shift)
 - [Animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Animations)
 - [Material](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Material)
 - [Vertex Color](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Vertex-Color)
