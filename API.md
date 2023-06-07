@@ -1,0 +1,1 @@
+export assets -> `bpy.ops.object.exportforunreal()`
