@@ -12,30 +12,34 @@ You can precisely choose which animations need to be exported.
 It includes a error checker to prevent potential problems and generate python scripts that can be used in Unreal Engine 4 to import the Camera Objects and Animations from your Blender project to a Level Sequence in Unreal Engine 4. All Camera Objects and their animations will import as Camera Actors.
 
 # Pages
-- [How Export To Unreal](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-Export-To-Unreal)
-- [Prepare Assets To Export](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Prepare-assets-to-export)
+- [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
+### Quick Start
+- [Blender For Unreal Engine - Quick Start](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Blender-For-Unreal-Engine-Quick-Start)
+### Overview Pages
+- [Transform And Pivot Point](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Transform-And-Pivot-Point)
 - [Level of details](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Level-of-details)
 - [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)
 - [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
 - [Camera Shift](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Camera-Shift)
 - [Animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Animations)
-- [Material](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Material)
-- [Vertex Color](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Vertex-Color)
+- [Materials](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Material)
+- [Vertex Colors](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Vertex-Color)
 - [Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Light-Maps)
 - [Alembic animations](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
-- [Export collection like a StaticMesh](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-collection-like-a-StaticMesh)
-- [Change export transform](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Change-export-transform)
-- [Modular skeletal mesh](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Modular-skeletal-mesh)
+- [Custom Properties Animation to Curves UE](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Custom-Properties-Animation-to-Curves-UE)
+- [Export Collection like a StaticMesh](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-collection-like-a-StaticMesh)
+- [Import Exported Assets to UE](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-import-assets)
+### Skeleton and Skeletal Meshs
+- [Modular Skeletal Meshs](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Modular-skeletal-mesh)
 - [Skeleton & Root bone](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Skeleton-&-Root-bone)
-- [Nomenclature](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Nomenclature)
-- [Export process](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-process)
-- [Addon Preferences](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Addon-Preferences)
-- [How avoid potential errors](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-avoid-potential-errors)
+- [UE Bone Structure and UE Mannequin](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UE-Bone-Structure-and-UE-Mannequin)
+### Additional Information
 - [API](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/API)
------------------------------
-- [How import assets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-import-assets)
------------------------------
+- [Nomenclature](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Nomenclature)
+- [Avoid potential errors](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-avoid-potential-errors)
+- [Addon Preferences](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Addon-Preferences)
+- [Export process](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-process)
 - [Examples files](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files)
 - [Support](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Support)
 
