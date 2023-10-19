@@ -3,8 +3,10 @@ Alembic export and import can take a lot of time.
 1. Select the asset you want to export (Armature with child or Mesh).
 2. Set the Export type property to "Export recursive".
 3. Check the box Export as "Alembic animation".
-4. Don't forget to check the box Alembic animation(s) in Asset types to export. Make sure that the animation was played at least once for baked cache. You can also use the command "bpy.ops.ptcache.bake_all()" to bake the physics. 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocAlembic.jpg">
+4. Don't forget to check the box Alembic animation(s) in Asset types to export. Make sure that the animation was played at least once for baked cache. You can also use the command "bpy.ops.ptcache.bake_all()" to bake the physics.
+
+![ExportAssetDocAlembic](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/687952be-8d89-4276-a1c3-acab450a1dc9)
+
 
 # Import Alembic assets in Unreal engine using Python
 - After export Alembic copy the Import Script.  
@@ -25,9 +27,13 @@ To avoid visibility issue you can create an Physics Asset.
 - Set Scale to 100,-100,100 (xyz).
 - Set Rotation to 90,0,0 (xyz).<br>
 Note: Alembic export and import can take a lot of time.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocParametersByType2.jpg">
+
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/70bdb2ea-0d9b-47c9-a892-746d4e641c76)
+
 Alembic example:
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocAlembicExample.gif">
+
+![ImportAssetDocAlembicExample](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c52c6a9a-5069-4760-8541-303b84c35810)
+
 
 To avoid visibility issue you can create an Physics Asset.
 - Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
