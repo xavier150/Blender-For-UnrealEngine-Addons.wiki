@@ -1,8 +1,5 @@
-# Videos
-- [How Import Blender assets to Unreal Engine](https://youtu.be/2ehb2Ih3Nbg)
-- [How Import Blender camera to Unreal Sequencer](https://youtu.be/Xx_9MQu2EkM)
-
 # Import Blender camera to Unreal with copy/paste
+It is possible to import camera into unreal engine via a simple copy paste.
 ![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
 
 
@@ -11,22 +8,34 @@ It is possible to import complete sequence from blender to unreal with camera cu
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocSequencerScriptExample.gif">
 
-1. In Blender open the panel Import Script and define the location where you want to import the sequencer into Unreal Engine with the name.
-2. Select your scene camera and set the Export type property on "Export recursive". Now repeat the task for all the camera.
-3. Check potential errors and process the export.
-4. Open the panel Clipboard Copy and click on appropriate button to easily copy the command for import sequencer.
+1. Blender Setup
+    - Open Blender and navigate to the Import Script panel.
+    - Define the location where you want to import the sequencer into Unreal Engine with a name.
+2. Export Cameras
+    - Select your scene camera and set the Export type property to "Export recursive".
+    - Repeat this step for all the cameras you want to export.
+3. Error Check and Export
+    - Check for potential errors in your setup.
+    - Process the export.
+4. Clipboard Copy
+    - Open the Clipboard Copy panel.
+    - Click the button "Copy import script (sequencer)" to copy the import command.
+5. Unreal Engine Setup
+    - In Unreal Engine open Output Log. Window > Output Log
+    - In the Output Log, use CTRL+V and run the command (Cmd type)  
+	`py "C:\[Folder]\ImportSequencerScript.py"`  
+	Use  Replace [Folder] with the actual file location of your ImportSequencerScript.
 
-5. In Unreal Engine open Output Log. Window > Developer Tools > Output Log
-6. In Output Log run the command (Cmd type): 
-	- `py "C:\[Folder]\ImportSequencerScript.py"` with your ImportSequencerScript file location. 
-	- The file ImportAssetScript.py is placed by default at the location of the blender file in folder ExportedFbx\
-7. Please note that the sequencer will be override on each import. I strongly recommend to use a separate sequencer for your cameras
-	- So you can manage your assets in a sequencer and keep another sequencer to override for your cameras.
+Please note that the sequencer will be overridden on each import.
+We strongly recommend using a separate sequencer for your cameras to manage your assets effectively.
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/d9d42f92-494b-4d11-94cb-5ccdf7bf5aad)
 
-To optimize the export time, there is an option for bake only the frames in the visible cuts.
+### Optimization
+To optimize the export time, there is an option to bake only the frames in the visible cuts. This option is enabled by default but can be disabled in the addon preferences.
 
 ![CamerasDocBakeOnlyVisibleCutsOffOn](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c45c5478-959b-43fd-a826-2f1f3c999a08)
 
-This is done by default but can be disabled in the addon preferences. Camera -> Bake Only Visible Cuts
+### Additional Tips
+
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
