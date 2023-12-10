@@ -1,5 +1,3 @@
-# Download And Installation
-
 1. Download addon:
 
 |Version|Blender Version|Download URL|
