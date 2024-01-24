@@ -17,5 +17,5 @@ Result:
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/f4df5cc5-adf2-4bf0-81c2-c62f63b81fae)  
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/627eee3d-57d1-4b61-baee-3ddd7cb23c4a)
 
-Asset Exemple:
-- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_CustomCurves.blend)
+## Asset Exemple
+- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
