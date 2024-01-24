@@ -8,6 +8,7 @@ Add-ons > Object > Object Properties > Export Procedure
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/00f866ae-b652-48b4-9d3b-54a1021d5149)
 
 Add-ons > Object > Object Advanced Properties > Export Custom Properties
+Custom properties that can be recognized as Curve Value in UE need to be set on Pose Bone, not Object.
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/713d081b-bbb1-4736-a93f-809a25fc7b15)
 
@@ -16,4 +17,5 @@ Result:
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/f4df5cc5-adf2-4bf0-81c2-c62f63b81fae)  
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/627eee3d-57d1-4b61-baee-3ddd7cb23c4a)
 
-Custom properties that can be recognized as Curve Value in UE need to be set on Bone, not Object.
+Asset Exemple:
+- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/master/docs/Examples/AssetsExample_CustomCurves.blend)
