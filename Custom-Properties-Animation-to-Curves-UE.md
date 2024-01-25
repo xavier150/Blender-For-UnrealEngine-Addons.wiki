@@ -19,3 +19,5 @@ Result:
 
 ## Asset Exemple
 - Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
+
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/40dd582c-248e-4695-b8e1-4964d590fb32)
