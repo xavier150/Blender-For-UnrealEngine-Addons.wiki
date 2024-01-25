@@ -1,3 +1,4 @@
+Functionaity added in v0.4.2.
 Thanks so much [SAM-tak](https://github.com/SAM-tak) for they works -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175
 
 ## Export custom properties animation to Curves UE readable
