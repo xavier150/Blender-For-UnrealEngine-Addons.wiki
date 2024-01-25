@@ -5,3 +5,6 @@ This works only on StaticMesh with importing.
 3. Select your main asset and open the panel Object Import Properties.
 4. Set LOD1, LOD2, [...] to your desired LODs.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocLods.jpg"> 
+
+## Asset Exemple
+- Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend)
