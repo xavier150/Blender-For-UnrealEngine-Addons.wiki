@@ -8,3 +8,6 @@ You can specify how the light map resolution will be generated
 With surface area you need click first on "Calculate surface area" button.
 This will calculate the object with all modifiers for update the calculated surface of the object.
 This value will then be used to calculate the lightmap taking into account the size of the object and your desired settings.
+
+## Asset Exemple
+- Download: [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LightMap.blend)
