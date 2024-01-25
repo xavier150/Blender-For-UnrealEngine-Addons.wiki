@@ -8,10 +8,10 @@ It possible to create collisions (StaticMesh) for your Assets directly in blende
 3. Open Collisions and Sockets panel and click on the appropriate button to convert the selection to either collider (Converted collider are green and now the child of the asset). 
 	- About StaticMeshes: [collision docs](https://docs.unrealengine.com/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#collision).
 	- If you want to create a capsule use 2 sphere in a same object.  
-          <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollisionCapsule.gif">
+          <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollisionCapsule.gif">
 	- If a "Not exported" child contains a collider, the collider will not be exported as the child.
 	- If you change the name of the object that contains the collider you will need to click on the Check potential errors button to update hierarchy name of all the colliders and sockets.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocCollision.jpg">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollision.jpg">
 
 # Collision Complexity
 
@@ -36,3 +36,6 @@ For example, in the image below the chair on the left has simple collision, and 
 ![](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
 
 More info here: [Simple versus Complex Collision](https://docs.unrealengine.com/5.0/en-US/simple-versus-complex-collision-in-unreal-engine/)
+
+## Asset Exemple
+- Download: @TODO
