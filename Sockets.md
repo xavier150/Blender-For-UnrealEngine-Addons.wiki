@@ -28,3 +28,6 @@ For the moment it is not possible to import the sockets directly with the Skelet
 
 ## Asset Exemple
 - Download: [AssetsExample_Socket.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Socket.blend)
+
+## Asset Exemple
+- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
