@@ -39,13 +39,12 @@ To avoid visibility issue you can create an Physics Asset.
 - Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
 ![image](https://user-images.githubusercontent.com/7216958/216168305-9b6624ed-02b6-4bf1-b8d0-3af56906c7b8.png)
 
-# Note
+## Asset Exemple
+- Download: [AssetsExample_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Alembic.blend)
 
-You can try with the Exemple File: AssetsExample_Alembic.blend
--> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files
 ![AlembicExportForUnrealEngine_Gif](https://user-images.githubusercontent.com/7216958/216207412-10a327d6-4614-4cd4-9395-e8a8795405d6.gif)
 
-
+## Note
 Nice to see about Alembic animation:
 - Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
 - Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
