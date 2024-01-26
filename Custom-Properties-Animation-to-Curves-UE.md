@@ -22,3 +22,7 @@ Result:
 - Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/40dd582c-248e-4695-b8e1-4964d590fb32)
+Blender test file curves:
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/8cbcd80c-b4dc-4b79-b9cc-ea504214190a)
+Result in Unreal:
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/f767c26c-91b9-4897-8e9c-620b477286d5)
