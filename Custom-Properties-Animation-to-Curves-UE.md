@@ -17,6 +17,8 @@ Result:
 ![ClampedEUCurve](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b8e203f4-e20f-4dd2-afe4-00fe2774b707)
 
 - For the moment only the Float custom propertys are supported.
+You can drive float propertys that should be exported with non float propertys.
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/008f5954-c158-4050-b10f-43ccda23bf3a)
 
 
 
