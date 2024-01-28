@@ -16,6 +16,8 @@ Result:
 - Blender use max and min in the property don't forget to update the limits values.  
 ![ClampedEUCurve](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b8e203f4-e20f-4dd2-afe4-00fe2774b707)
 
+- For the moment only the Float custom propertys are supported.
+
 
 
 ## Asset Exemple
