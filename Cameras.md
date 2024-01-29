@@ -1,42 +1,45 @@
-# Import Blender camera to Unreal with copy/paste
-It is possible to import camera into unreal engine via a simple copy paste.
+
+It is possible to import camera into Unreal Engine including all tracks like FocalLength or F-stop.  
+You can use copy/paste or import script for animated cameras.
+
+## Import with copy/paste
+You can copy/paste cameras the buttons: "Copy active camera for Unreal" or "Copy selected camera(s) for Unreal"  
+(Use CTRL+V in Unreal viewport)  
 ![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
 
+## Prepare assets for import script.
+If you want animated camera you need use import script for create an sequencer.
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ImportAssetDocSequencerScriptExample.gif">
 
-# Import Blender camera to Unreal Sequencer with python
-It is possible to import complete sequence from blender to unreal with camera cut management and animations on special tracks like FOV (FocalLength), Aperture (F-stop), and Focus Distance. The Camera cuts are generated with Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
+1. Select the camera you want to export.
+2. Repeat this step for all the cameras you want to export.
+3. Open the Tool panel in 3D View (T), enlarge it.
+4. Open Unreal Engine Panel > Object > General.
+5. Set the Export Type property to "Export Recursive".
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ImportAssetDocSequencerScriptExample.gif">
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/4f943858-297f-471a-a5e7-aa64ac466cf4)
 
-1. Blender Setup
-    - Open Blender and navigate to the Import Script panel.
-    - Define the location where you want to import the sequencer into Unreal Engine with a name.
-2. Export Cameras
-    - Select your scene camera and set the Export type property to "Export recursive".
-    - Repeat this step for all the cameras you want to export.
-3. Error Check and Export
-    - Check for potential errors in your setup.
-    - Process the export.
-4. Clipboard Copy
-    - Open the Clipboard Copy panel.
-    - Click the button "Copy import script (sequencer)" to copy the import command.
-5. Unreal Engine Setup
-    - In Unreal Engine open Output Log. Window > Output Log
-    - In the Output Log, use CTRL+V and run the command (Cmd type)  
-	`py "C:\[Folder]\ImportSequencerScript.py"`  
-	Use  Replace [Folder] with the actual file location of your ImportSequencerScript.
+## Export
+1. In the export panel click on "Export For Unreal Engine" 
+2. Copy import script with "Copy import script (Assets)"  
+![image](https://user-images.githubusercontent.com/7216958/235933414-a6de54c3-df9a-4528-9020-cee5ccaa0258.png)  
+3. In Unreal Engine paste with Ctrl+V in console and press enter.  
+![image](https://user-images.githubusercontent.com/7216958/235933825-f562351f-b5a2-49a1-a0c6-0f68b3db8985.png)
 
-Please note that the sequencer will be overridden on each import.
-We strongly recommend using a separate sequencer for your cameras to manage your assets effectively.
-
+Tada!
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/d9d42f92-494b-4d11-94cb-5ccdf7bf5aad)
 
-### Optimization
-To optimize the export time, there is an option to bake only the frames in the visible cuts. This option is enabled by default but can be disabled in the addon preferences.
+### Notes
+- The sequencer will be overridden on each import.  
+I strongly recommend using a separate sequencer for your cameras to manage your assets effectively.
+
+
+- To optimize the export time, there is an option to bake only the frames in the visible cuts. 
+This option is enabled by default but can be disabled in the addon preferences.
 
 ![CamerasDocBakeOnlyVisibleCutsOffOn](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c45c5478-959b-43fd-a826-2f1f3c999a08)
 
-### Additional Tips
+- The Camera cuts are generated with blender Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
