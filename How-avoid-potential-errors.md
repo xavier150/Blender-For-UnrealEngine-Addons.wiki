@@ -1,7 +1,7 @@
 Blender For Unreal Engine includes a error checker to prevent the all potential problems.
 You have an explanation of the problem and how to solve it. In addition to the possibility in certain cases of correcting the problem automatically.
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/ExportAssetDocPotentialErrors2.jpg">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocPotentialErrors2.jpg">
 
 This doc is just a list of potential error with explanations. In progress...
 
@@ -17,12 +17,12 @@ Note: With my addon all skeletal mesh are exported with the name "Armature" for 
 More info here: [Skeleton & Root bone](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/How-export-assets#skeleton--root-bone)
 
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_MultipleRootBones.png" width="900">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/PotentialErrorDoc_MultipleRootBones.png" width="900">
 
 # Bendy Bone
 Bendy bones are not supported by Unreal Engine, so that better to disable it if you want the same animation in Unreal Engine and blender.
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_BendyBone.gif" width="500">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/PotentialErrorDoc_BendyBone.gif" width="500">
 
 # Non Relative Scale 
 In Unreal Engine you can't do extremes scaling like zero scale or non relative scale.  
@@ -32,7 +32,7 @@ In Unreal Engine you can't do extremes scaling like zero scale or non relative s
 # Armature Child With Bone Parent
 If you use Parent Bone to parent your mesh to your armature the import will fail. Unreal Engine use the vertex groups so you need use vertex groups for parent your mesh.
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/master/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
+<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
 
 More info:
 - https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html
