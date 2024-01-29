@@ -40,9 +40,9 @@ This option is enabled by default but can be disabled in the addon preferences.
 
 - The Camera cuts are generated with blender Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
 
-- ### Unit Scale issue
-    For export to Unreal Engine it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.
-    In the case of cameras it will also be necessary to scale the Focal Length and F-Stop variables.
+- More info about unit scale and Depth of Field here: [Camera Depth of Field](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Camera-Depth-of-Field)
+
+- More info about camera shift here: [Camera Shift](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Camera-Shift)
 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
