@@ -33,13 +33,16 @@ Tada!
 - The sequencer will be overridden on each import.  
 I strongly recommend using a separate sequencer for your cameras to manage your assets effectively.
 
-
 - To optimize the export time, there is an option to bake only the frames in the visible cuts. 
 This option is enabled by default but can be disabled in the addon preferences.
 
 ![CamerasDocBakeOnlyVisibleCutsOffOn](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c45c5478-959b-43fd-a826-2f1f3c999a08)
 
 - The Camera cuts are generated with blender Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
+
+- ### Unit Scale issue
+    For export to Unreal Engine it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.
+    In the case of cameras it will also be necessary to scale the Focal Length and F-Stop variables.
 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
