@@ -39,3 +39,6 @@ To optimize the export time, there is an option to bake only the frames in the v
 ### Additional Tips
 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
+
+## Asset Exemple
+- Download: [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Cameras.blend)
