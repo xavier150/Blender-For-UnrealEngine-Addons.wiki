@@ -44,6 +44,8 @@ This option is enabled by default but can be disabled in the addon preferences.
 
 - More info about camera shift here: [Camera Shift](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Camera-Shift)
 
+- Test animated camera in Blender and Unreal Engine [Render Blender vs Unreal](https://youtu.be/XAj37R-GOXM)
+
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Exemple
