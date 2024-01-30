@@ -2,8 +2,18 @@ It is possible in Blender like on some real cameras to offset the camera using S
 ![BlenderCameraShift](https://user-images.githubusercontent.com/7216958/235893007-1c5440a1-2163-4639-a3c2-ecf304ea1f3d.gif)
 It not an rotation is a shift. Exemple of use: https://youtu.be/b1rUuvH3fs8
 
-This effect is unfortunately not supported in Unreal Engine currently, so I recommend you not to use the shift.
-That said, there are still ways to reproduce this effect in Unreal Engine.
+This effect is unfortunately not supported in Unreal Engine by default. 
+
+To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tools or trick the shift with an Post Process.
+
+## ArchViz Tools
+The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.
+My plugin support it, you just need set the camera type as Archvis.
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/ef568de5-d944-44be-98d7-06c56690029d)
+
+
+## Post Process trick (Not recommended)
+The post process trick is a bad way because you will lost optimisation, quality and you need animate the shift you self.
 
 - Duplicate your camera
 - Reset the shift values
