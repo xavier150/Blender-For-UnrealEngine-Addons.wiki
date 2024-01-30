@@ -1,11 +1,14 @@
 Unreal Engine can auto generate Light Maps UVs using the first UV map of you mesh.  
+
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/93075275-1e92-42e3-9fdc-3c6fde4ffeec)
 
 If your mesh don't have UV map you need create one.  
 You can create the UV map at hand or use "Smart UV Project" tools for generate it. "Lightmap Pack" is not recommended.
 
 
-Here three UV Maps for light map use, from left to right: hand made, Smart UV Project and Lightmap Pack  
+Here three UV Maps for light map use, from left to right: hand made, Smart UV Project and Lightmap Pack.  
+(You can use Right click -> Open in new tab)
+
 Hand UV Map|Smart UV Poject|Lightmap Pack
 :-------------------------:|:-------------------------:|:-------------------------:
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/14bd06be-00ce-4a55-908e-b55d6c76a362) | ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/59121ef8-ff66-4f89-be00-4af6d9c79522) | ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/769e55ad-8f31-4cc9-855e-cb0fc170a330)
