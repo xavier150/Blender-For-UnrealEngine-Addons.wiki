@@ -8,12 +8,16 @@ In addon preferance you can choose to rescale DOF vars at the export with unit s
 (I recommend you to keep on True)
 
 ### DOF Test
-Here the result in Blender with the blender property and result property in Unreal Engine.
-
-
+Here the results, first in Unreal Engine:
+```
+[Unreal Engine]
+Focus Distance: 1600 (1600cm)
+Aperture: 0.2
+```
+DOF in blender before export. Good but do not use unit scale at 0.01
 ```
 [Blender]
-Focus Distance: 0.16
+Focus Distance: 16.0 (16 m)
 F-Stop: 0.2
 ----------------
 Unit Scale: 1.0
@@ -21,13 +25,14 @@ Scene Scale: 1.0
 Scale F-Stop and Focus Distance with Unit Scale: On
 
 [Unreal Engine]
-Focus Distance: 1600
+Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
 
+Unit scale at 0.01 and bigger values but keep the same result in Blender and Unreal Enngine. <-- RECOMMENDED
 ```
 [Blender]
-Focus Distance: 16.0
+Focus Distance: 1600.0 (16m)
 F-Stop: 0.002
 ----------------
 Unit Scale: 0.01
@@ -35,13 +40,14 @@ Scene Scale: 100.0
 Scale F-Stop and Focus Distance with Unit Scale: ON
 
 [Unreal Engine]
-Focus Distance: 1600
+Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
 
+Unit scale at 0.01 and keep default values but wrong result in Blender before import.
 ```
 [Blender]
-Focus Distance: 0.16
+Focus Distance: 16.0 (0.16m)
 F-Stop: 0.2
 ----------------
 Unit Scale: 0.01
@@ -49,7 +55,7 @@ Scene Scale: 100.0
 Scale F-Stop and Focus Distance with Unit Scale: OFF
 
 [Unreal Engine]
-Focus Distance: 1600
+Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
 
