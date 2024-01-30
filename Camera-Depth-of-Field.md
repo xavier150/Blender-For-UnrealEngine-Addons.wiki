@@ -1,7 +1,7 @@
 ## Unit Scale issue
-For export to Unreal Engine it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.
-In the case of cameras it will also be necessary to scale the Depth of Field variables as Focal Length and F-Stop.
-In addon preferance you can choose to rescale DOF vars at the export with unit scale.
+For export to Unreal Engine it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.  
+In the case of cameras it will also be necessary to scale the Depth of Field variables as Focal Length and F-Stop.  
+In addon preferance you can choose to rescale DOF vars at the export with unit scale.  
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b1bd5b4c-33cf-4e3c-a671-d0e2f1b76481)
 
