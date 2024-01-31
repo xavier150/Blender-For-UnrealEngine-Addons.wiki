@@ -7,9 +7,14 @@ This effect is unfortunately not supported in Unreal Engine by default.
 To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tools or trick the shift with an Post Process.
 
 ## ArchViz Tools
-The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.
-My plugin support it, you just need set the camera type as Archvis.  
+The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.  
+My plugin support it, you just need set the camera type as "Archvis".  
+
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/ef568de5-d944-44be-98d7-06c56690029d)
+Result in sequencer.
+![CameraShift_2](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/28f37108-1822-4d92-a9f8-0c0b8f51604f)
+
+
 
 
 ## Post Process trick (Not recommended)
