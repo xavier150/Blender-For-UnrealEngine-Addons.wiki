@@ -3,7 +3,7 @@ It is possible to import camera into Unreal Engine including all tracks like Foc
 You can use copy/paste or import script for animated cameras.
 
 ## Import with copy/paste
-You can copy/paste cameras the buttons: "Copy active camera for Unreal" or "Copy selected camera(s) for Unreal"  
+You can copy/paste cameras with the buttons: "Copy active camera for Unreal" or "Copy selected camera(s) for Unreal"  
 (Use CTRL+V in Unreal viewport)  
 ![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
 
