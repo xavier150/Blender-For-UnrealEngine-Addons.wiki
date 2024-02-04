@@ -8,7 +8,7 @@ You can copy/paste splines and curves with the buttons:
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/934c73ff-3d56-4d28-b871-e140b9012f1a)
 
 ## Notes
- - Bezier and Poly curves works native in Unreal Engine but NURBS curves will be resampled
+ - Bezier and Poly curves works native in Unreal Engine but NURBS curves will be resampled.
 
 ## Asset Exemple
 - Download: 
