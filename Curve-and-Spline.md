@@ -12,11 +12,12 @@ You can copy/paste splines and curves with the buttons:
 Resampled curves require a lot more points. The addon resample the curve at export using a resolution of 12 between the points.  
 So if you can, I recommend not using NURBS curves to avoid altering the optimization of your game.
 
-Bezier in Blender|NURBS curves in Blender|
-:-------------------------:|:-------------------------:
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/bd61e2a5-e9e4-41a2-b5cc-6c27fdc2f8b3)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c6837b79-efa4-42c2-88e7-d9a3fd84b23e)| 
-Bezier in Unreal Engine|NURBS curves in Unreal Engine|
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c02880e5-440c-4a9d-9cec-4279c1b34ba8)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1a394849-4146-4180-82e4-89b9ad9926aa)| 
+Bezier in Blender|NURBS curves in Blender|Poly curves in Blender
+:-------------------------:|:-------------------------:|:-------------------------:
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/bd61e2a5-e9e4-41a2-b5cc-6c27fdc2f8b3)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c6837b79-efa4-42c2-88e7-d9a3fd84b23e)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/bddd31df-6c63-4ce5-a324-63b08d884f61)
+Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engine
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c02880e5-440c-4a9d-9cec-4279c1b34ba8)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1a394849-4146-4180-82e4-89b9ad9926aa)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/bb87d887-22fd-47ac-bd77-ba6dcf96306d)
+
 
 
 ## Asset Exemple
