@@ -18,6 +18,9 @@ Bezier in Blender|NURBS curves in Blender|Poly curves in Blender
 Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engine
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c02880e5-440c-4a9d-9cec-4279c1b34ba8)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1a394849-4146-4180-82e4-89b9ad9926aa)|![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/bb87d887-22fd-47ac-bd77-ba6dcf96306d)
 
+- The addon cannot calculate the constant length with the same precision as in Unreal Engine.  
+    So recommend you to calculate it with a simple edit as in this gif:
+![SimpleSplineEditToRecalculateLength](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c7f31397-ff02-4595-8fc7-9bcd16b67db8)
 
 
 ## Asset Exemple
