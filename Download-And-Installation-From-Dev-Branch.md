@@ -9,5 +9,5 @@
 5. Install the new zip file in Blender.
 [Download and installation](#download-and-installation)
 
-## Download And Installation (Releases)
+### Download And Installation (Releases)
 Read here -> [Download And Installation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation)
