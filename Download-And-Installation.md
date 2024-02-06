@@ -26,5 +26,5 @@ If you would like to have the Add-on enabled every time you start Blender, click
 
 ![image](https://user-images.githubusercontent.com/7216958/210085504-e46931f2-d805-4522-b699-366473b4c26d.png)
 
-## Download And Installation From Dev Branch
+### Download And Installation From Dev Branch
 Moved here -> [Download And Installation From Dev Branch](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation-From-Dev-Branch)
