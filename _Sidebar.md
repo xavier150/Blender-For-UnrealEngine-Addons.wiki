@@ -2,6 +2,7 @@
 - [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
 ### Quick Start
 - [Download And Installation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation)
+- [Download And Installation From Dev Branch](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation-From-Dev-Branch)
 - [Blender For Unreal Engine - Quick Start](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Blender-For-Unreal-Engine-Quick-Start)
 ### Videos
 - How Import Blender assets to Unreal Engine -> https://youtu.be/2ehb2Ih3Nbg
