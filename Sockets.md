@@ -23,7 +23,8 @@ Blender not allowing you to have multiple objects having the same name. If you n
 
 For Skeletal Mesh sockets you can use the generate copy / paste in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
 And paste directly in your skeletal mesh.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCopySkeletalMeshSocket.png"> 
+![ExportAssetDocCopySkeletalMeshSocket](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/e1da2f46-c2af-4246-a8bd-cc06d418dcf6)
+
 For the moment it is not possible to import the sockets directly with the Skeletal Mesh so you need use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
 
 ## Asset Exemple
