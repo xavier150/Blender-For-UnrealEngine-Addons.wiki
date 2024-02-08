@@ -3,10 +3,10 @@
 ## Download
 1. Download addon:
 
-|Version|Blender Version|Download URL|
-|---|---|---|
-|v0.4.2 |Blender 2.8 - 4.0|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2)|
-|v0.2.3d|Blender 2.7|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d)|
+|Version|Blender Version|Release log|Direct Download|
+|---|---|---|---|
+|v0.4.2 |Blender 2.8 - 4.0|[Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2)|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v0.4.2/blender-for-unrealengine.zip)|
+|v0.2.3d|Blender 2.7|[Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d)|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v.0.2.3d/blender-for-unrealengine_2.7.zip)|
 
 Or previous versions: [Releases page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases)
 
