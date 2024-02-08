@@ -5,8 +5,7 @@ We will see how to prepare and export an assets.
 1. Select the object you want to export.
 2. Open the Tool panel in 3D View (T), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
-4. Set the Export Type property to "Export Recursive".
-
+4. Set the Export Type property to "Export Recursive".  
 ![image](https://user-images.githubusercontent.com/7216958/235932648-e07a19a5-8155-4114-81e1-f9ed47c70f99.png)
 
 
@@ -26,3 +25,10 @@ If you don't want to export a child select it and set Export Type to "Not Export
   
 Tada!  
 ![image](https://user-images.githubusercontent.com/7216958/235934078-22029e20-dc51-4ec3-ad3f-4e581a130da2.png)
+
+
+Please note that the addon does not manage materials.
+
+## Other
+
+Read the wiki for more info. [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
