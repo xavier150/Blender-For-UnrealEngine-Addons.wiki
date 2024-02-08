@@ -9,24 +9,12 @@ We will see how to prepare and export an assets.
 
 ![image](https://user-images.githubusercontent.com/7216958/235932648-e07a19a5-8155-4114-81e1-f9ed47c70f99.png)
 
-|Value|Description|
-|---|---|
-|Export recursive |Export self object and all children|
-|Auto|Export with the parent if the parents is "Export Recursive".|
-|Not exported|Will never export.|
-
-
 
 5. Now repeat the task for all the objects you want to export.  
 Please note each object having the property "Export Recursive" will export with all its children in a Fbx file.  
 If you don't want to export a child select it and set Export Type to "Not Exported"
 
-## About Skeletal Meshs
-For a Skeletal mesh it the **Armature** you need to set as "Export Recursive".  
-You can keep the childs meshs on "Auto" or set "Not Exported"
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/6355b08b-d362-4f15-894c-3c5322fa6644)  
-Note on the child meshes you can use one armature modifier or armature constraints.  
 
 
 ## Export
