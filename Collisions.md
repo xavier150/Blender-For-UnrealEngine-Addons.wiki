@@ -38,4 +38,4 @@ For example, in the image below the chair on the left has simple collision, and 
 More info here: [Simple versus Complex Collision](https://docs.unrealengine.com/5.0/en-US/simple-versus-complex-collision-in-unreal-engine/)
 
 ## Asset Exemple
-- Download: @TODO
+- Download: [AssetsExample_Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collisions)
