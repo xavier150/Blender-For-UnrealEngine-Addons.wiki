@@ -5,10 +5,7 @@
 
 |Version|Blender Version|Download URL|
 |---|---|---|
-|v0.4.2 (Preview3) |Blender 2.8 - 4.0|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2_preview3)|
-|v0.4.2 (Preview2) |Blender 2.8 - 4.0|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2_preview2)|
-|v0.4.2 (Preview1) |Blender 2.8 - 4.0|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2_preview1)|
-|v0.4.1 |Blender 2.8 - 3.6|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.1)|
+|v0.4.2 |Blender 2.8 - 4.0|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v0.4.2)|
 |v0.2.3d|Blender 2.7|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d)|
 
 Or previous versions: [Releases page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases)
