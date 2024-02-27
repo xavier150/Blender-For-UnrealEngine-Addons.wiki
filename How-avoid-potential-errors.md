@@ -35,8 +35,13 @@ If you use Parent Bone to parent your mesh to your armature the import will fail
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
 
 # Scene Frame rate
-...
+Frame rate denominator and numerator must be an int32 over zero.  
+Float denominator and numerator is not supported in Unreal Engine Sequencer.
 
-More info:
+![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/30dd640c-5fbd-4c0a-bca4-6ea681d1464f)
+
+
+
+# More info:
 - https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html
 - https://www.youtube.com/watch?v=dKZrzG5r13g
