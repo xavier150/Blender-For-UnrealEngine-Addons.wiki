@@ -34,6 +34,9 @@ If you use Parent Bone to parent your mesh to your armature the import will fail
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/PotentialErrorDoc_ArmatureChildWithBoneParent.png">
 
+#Scene Frame rate
+...
+
 More info:
 - https://docs.blender.org/manual/en/latest/sculpt_paint/weight_paint/usage.html
 - https://www.youtube.com/watch?v=dKZrzG5r13g
