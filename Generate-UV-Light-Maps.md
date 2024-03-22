@@ -31,9 +31,12 @@ Hand UV Map|Smart UV Poject|Lightmap Pack
 
 
 ## Notes
-- More detail here: [Understanding Lightmapping in Unreal Engine](https://docs.unrealengine.com/5.3/en-US/understanding-lightmapping-in-unreal-engine/)
-- About UV Maps -> [UV Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UV-Maps)
-- About Light Maps -> [Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Light-Maps)
+
+
+- UE Docs: [Generating Lightmap UVs](https://dev.epicgames.com/documentation/en-us/unreal-engine/generating-lightmap-uvs-in-unreal-engine)
+- UE Docs: [Understanding Lightmapping in Unreal Engine](https://docs.unrealengine.com/5.3/en-US/understanding-lightmapping-in-unreal-engine/)
+- BFU Docs: [UV Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UV-Maps)
+- BFU Docs: [Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Exemple
