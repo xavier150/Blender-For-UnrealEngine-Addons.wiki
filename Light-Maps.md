@@ -10,6 +10,8 @@ This will calculate the object with all modifiers for update the calculated surf
 This value will then be used to calculate the lightmap taking into account the size of the object and your desired settings.
 
 ## Note
+- UE Docs: [Generating Lightmap UVs](https://dev.epicgames.com/documentation/en-us/unreal-engine/generating-lightmap-uvs-in-unreal-engine)
+- UE Docs: [Understanding Lightmapping in Unreal Engine](https://docs.unrealengine.com/5.3/en-US/understanding-lightmapping-in-unreal-engine/)
 - BFU Docs: [UV Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UV-Maps)
 - BFU Docs: [Generate UV Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Generate-UV-Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
