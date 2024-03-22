@@ -1,9 +1,9 @@
 ### Detail About UV Maps
-The number of UV cards you can use is limited.
+The number of UV maps you can use is limited.
 
-- **8** for In Blender  
-- **8** for **Static Mesh** in Unreal Engine  
-- **4** for **Skeletal Mesh** in Unreal Engine  
+- **8** for In Blender.
+- **8** for **Static Mesh** in Unreal Engine.
+- **4** for **Skeletal Mesh** in Unreal Engine. 
 
 ## Geometry Node UV
 Since v0.4 update it no possible to export Geometry Node attribute as Uv!  
