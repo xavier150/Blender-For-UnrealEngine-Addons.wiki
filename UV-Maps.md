@@ -15,8 +15,14 @@ Since v0.4 update it no possible to export Geometry Node attribute as Uv!
 ## Extreme UV Scale
 You can correct extreme UV for better quality in Unreal Engine.
 This is useful if you use UVProject Modifier in Blender.
+
+With correct button in Tools > UV Map  
+![Fix Extreme UV Scale button](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/dfdb63c7-552e-402d-8479-316286993ec1)
+
+With auto correct at export (Make export slower)  
 ![image](https://user-images.githubusercontent.com/7216958/209090993-691818b7-e628-48a6-900c-050dcf327b89.png)
 
+Result  
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocUVcorrected.jpg">
 
 ## Notes
