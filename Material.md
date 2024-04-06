@@ -11,7 +11,7 @@ Material Search Location will link the materials that has the same name.
 I'm looking for use [glTF](https://www.khronos.org/gltf/) in future instead of FBX
 
 ## Note
-- UE Docs: [Generating Lightmap UVs](https://dev.epicgames.com/documentation/fr-fr/unreal-engine/importing-materials-reference-in-unreal-engine?application_version=5.3)
+- UE Docs: [Importing Materials Reference](https://dev.epicgames.com/documentation/fr-fr/unreal-engine/importing-materials-reference-in-unreal-engine?application_version=5.3)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Exemple
