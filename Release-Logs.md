@@ -1,3 +1,5 @@
+### All version since 2.8
+
 | Version | Release Log | Compatibility |
 |---------|-------------|---------------|
 | 4.3.1   | [Version 4.3.1](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_4.3.1.md) | 2.8 - 4.2 |
@@ -22,6 +24,11 @@
 | 2.4.2   | [Version 2.4.2](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.4.2.md) | 2.8 - ??? |
 | 2.4.1   | [Version 2.4.1](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.4.1.md) | 2.8 - ??? |
 | 2.4.0   | [Version 2.4.0](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.4.0.md) | 2.8 - ??? |
+
+### 2.7 and older versions
+
+| Version | Release Log | Compatibility |
+|---------|-------------|---------------|
 | 2.3.3   | [Version 2.3.3](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.3.3.md) | ??? - 2.7 |
 | 2.3.2   | [Version 2.3.2](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.3.2.md) | ??? - 2.7 |
 | 2.3.1   | [Version 2.3.1](https://github.com/xavier150/BlockingStarterPack/blob/main/ReleaseLogs/Version_2.3.1.md) | ??? - 2.7 |
