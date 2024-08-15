@@ -27,5 +27,8 @@ Export specified mesh parts.
 Export and here the result:  
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1829d374-b034-4f28-a249-0adb10bca557)
 
+## Notes
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
+
 ## Asset Exemple
 - Download: [AssetsExample_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_ModularExport.blend)
