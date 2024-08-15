@@ -43,3 +43,8 @@ And it occurs taking a posture that is 180 degrees inverted from what you see in
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/5dc16274-a12d-488f-8e53-583a5d6cbfb0)
 
 By turning on this feature, you can force a uniform scale value when exporting, instead of correcting non-uniform scale values
+
+## Notes
+- BFU Docs: [Skeleton & Root bone](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Skeleton-&-Root-bone)
+- BFU Docs: [Unit Scale](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Unit-Scale)
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
