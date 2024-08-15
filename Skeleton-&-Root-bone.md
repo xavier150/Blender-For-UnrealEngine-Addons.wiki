@@ -11,4 +11,5 @@ Please note you will have to re import the skeletal meshs and animations at ever
 
 ## Notes
 - BFU Docs: [Unit Scale](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Unit-Scale)
+- BFU Docs: [UE Bone Structure and UE Mannequin](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UE-Bone-Structure-and-UE-Mannequin)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
