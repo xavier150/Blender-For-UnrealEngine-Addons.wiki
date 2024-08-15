@@ -8,3 +8,7 @@ You can also set the desired root bone name and scale.
 Warning: If the name used is "Armature", Unreal Engine will remove the root bone.
 
 Please note you will have to re import the skeletal meshs and animations at everyone change on this page.
+
+## Notes
+- BFU Docs: [Unit Scale](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Unit-Scale)
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
