@@ -1,4 +1,4 @@
-# Wiki
+# Documentation
 - [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
 
 ### Quick Start
@@ -41,9 +41,6 @@
 - How Import Blender camera to Unreal Sequencer -> https://youtu.be/Xx_9MQu2EkM
 - Old Teaser -> https://youtu.be/YLOZZIlhgaM
 
-### Community videos
-- Camera Tracking From Blender To Unreal Engine -> https://www.youtube.com/watch?v=Ta0am2wC-SI
-
 ### Additional Information
 - [API](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/API)
 - [Nomenclature](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Nomenclature)
@@ -51,4 +48,8 @@
 - [Addon Preferences](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Addon-Preferences)
 - [Export process](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Export-process)
 - [Examples files](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Examples-files)
+
+
+### Community
+- [Community Spotlight](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Community-Spotlight)
 - [Support](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Support) <3
