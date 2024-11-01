@@ -1,32 +1,33 @@
-I work on this addon often and add a lot of functionality. If you want to test the work in progress you can test the development branch.
+I work on this addon often and add a lot of functionality.  
+If you want to test the work in progress, you can try the development branch.
 
-## Get the dev addon as Zip.
-1. Go the the [Github page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons) and switch Branch to "Dev"
+## Get the dev addon files.
+1. Go to the [Github page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons) and switch the branch to "Dev".
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b582bf78-e91a-42c9-9cce-6c0483cf36d3)
+   ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b582bf78-e91a-42c9-9cce-6c0483cf36d3)
 
-2. Download source file as Zip file.
-3. Extract "blender-for-unrealengine" folder  
+2. Download the source files as a ZIP file.
+3. Extract the content.
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/a2c340c1-1c0c-4a20-9261-ae2be2386d7e)
+## Build and Install the Addon from Blender
+4. Open Blender.
+5. Go to the Scripting workspace and create a new text file.
+6. Paste the following script:
 
-4. Compress "blender-for-unrealengine" as new Zip file.
+   ```python
+   # Run this script in Blender to build and install Blender For Unreal Engine.
+   import os
+   import importlib.util
 
-## Install the Addon
+   # /!\ Replace with the addon location /!\
+   dir = r"C:\Users\BleuRaven\Downloads\Blender-For-UnrealEngine-Addons-Dev\blender-for-unrealengine"
 
-1. In Blender open User Preferences (Ctrl+Alt+U) and under Add-ons. 
-2. If an old version of the addon is already installed: uninstall it
-3. Click Install from File. Then navigate to the addon .zip file and select it.  
+   script_path = os.path.join(dir, "bbam/exec/install_from_blender.py")
+   spec = importlib.util.spec_from_file_location("install_from_blender", script_path)
+   module = importlib.util.module_from_spec(spec)
+   spec.loader.exec_module(module)
+   ```
+7. Update the variable 'dir' with the correct location and run the script to install.
 
-![image](https://user-images.githubusercontent.com/7216958/210084997-755111d8-cd4e-4a3b-991b-e846ac794596.png)
+   ![image](https://github.com/user-attachments/assets/ae7903ef-8154-414b-80e2-5c60334361f0)
 
-4. It should now appear in the window and you can tick the checkbox in the upper right to enable it.  
-
-![image](https://user-images.githubusercontent.com/7216958/210085334-e37d2c3b-0297-4b45-8995-4e845404d185.png)
-
-Note: If you would like to have the Add-on enabled every time you start Blender,  
-click Save User Settings at the bottom of the user settings window.
-
-5. You can found the addons in the right side panel (N)  
-
-![image](https://user-images.githubusercontent.com/7216958/210085504-e46931f2-d805-4522-b699-366473b4c26d.png)
