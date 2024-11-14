@@ -3,10 +3,11 @@
 ## Download
 1. Download addon:
 
-|Version|Blender Version|Release log|Direct Download|
-|---|---|---|---|
-|v4.3.8 |Blender 2.8 - 4.3|[Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.3.8)|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.1/blender_for_unrealengine-4.3.8.zip)|
-|v2.3.3|Blender 2.7|[Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d)|[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v.0.2.3d/blender-for-unrealengine_2.7.zip)|
+| Version | Release log | Blender 2.7 | Blender 2.8 - 4.1 | Blender 4.2 | Blender 4.3 |
+|---------|-------------|-------------|--------------------|-------------|-------------|
+| v4.3.8  | [Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.3.8) | <center>X</center> | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.8/unrealengine_assets_exporter_4.3.8-blender_2.8-4.1.zip) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.8/unrealengine_assets_exporter_4.3.8-blender_4.2.zip) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.8/unrealengine_assets_exporter_4.3.8-blender_4.3.zip) |
+| v2.3.3  | [Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v.0.2.3d/blender-for-unrealengine_2.7.zip) | <center>X</center> | <center>X</center> | <center>X</center> |
+
 
 Or previous versions: [Releases page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases)
 
