@@ -16,7 +16,9 @@ hus, depending on the part, the correspondence between the bone direction and th
 
 ## New export options
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/2304f178-9c3e-4440-bef1-1b7166cbb4ac)
+![image](https://github.com/user-attachments/assets/b10bc03b-e2d4-4ec1-a8c2-560a11217244)
+
+First you need to set tht export procedure to UE Standard
 
 ### Revert direction of symmetry right side bones
 As described above, in UE, the right side bones are inverted on all axes compared to the left side, so this is an option to invert the coordinate axes of the right side bones.
