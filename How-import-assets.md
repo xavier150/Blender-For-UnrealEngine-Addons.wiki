@@ -1,7 +1,12 @@
-# Import assets in Unreal engine
+# Import assets in Unreal engine (Interchange Pipline)
+In Progress...
+
+
+# Import assets in Unreal engine (Old FBX Import)
 Depending on the object type, the import parameters are not the same.
 - For Static mesh assets you need tick CombineMeshs.
 - For Skeletal mesh assets you need tick Import Morph Targets if you use Shape Keys.
+- For the both you need use **Import Normal and Tangents** at Normal Import Method
 - The animation assets should be imported after the skeletal mesh.
 - For animations assets untick Import Mesh and select you Skeleton in Skeleton.
 ![Import Options](https://user-images.githubusercontent.com/7216958/234401979-7ee030fb-02d2-4f53-832b-28e295258e25.png)
