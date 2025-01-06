@@ -9,7 +9,7 @@ Depending on the object type, the import parameters are not the same.
 - For the both you need use **Import Normal and Tangents** at Normal Import Method
 - The animation assets should be imported after the skeletal mesh.
 - For animations assets untick Import Mesh and select you Skeleton in Skeleton.
-![Import Options](https://user-images.githubusercontent.com/7216958/234401979-7ee030fb-02d2-4f53-832b-28e295258e25.png)
+![NewFBXDetails](https://github.com/user-attachments/assets/7bb094ec-0494-4506-9f19-06dfc78803e5)
 
 
 About alembic animation see the new page: [Alembic animation](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Alembic)
