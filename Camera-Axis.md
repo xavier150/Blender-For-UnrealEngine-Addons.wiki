@@ -1,6 +1,12 @@
-This is the camera axis curve when you direclty animate the camera object.
-
 Page in progress...
+
+This is the camera axis curve when you direclty animate the camera object:  
+[img]  
+As you can see the curve is correct with big rotation range.
+
+This is the camera axis curve when contraint to an animated object (Exemple a camera Rig):  
+[img]  
+
 
 ## Asset Exemple
 - Download: 
