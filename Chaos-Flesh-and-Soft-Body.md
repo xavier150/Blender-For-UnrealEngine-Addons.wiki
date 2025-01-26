@@ -6,3 +6,6 @@ Chaos Flesh provides high-quality, real-time simulation of deformable (soft) bod
 
 Next steps and tutorial for Unreal Engine 5.5:
 https://dev.epicgames.com/community/learning/tutorials/pLYl/unreal-engine-chaos-flesh-starfish-tutorial-5-5
+
+## Note
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
