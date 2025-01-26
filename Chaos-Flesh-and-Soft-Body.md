@@ -1,0 +1,5 @@
+# Chaos Flesh with Skeletal Mesh
+- You need a root bone at location Zero or the Kinematic Skeleton Constraint will not works.
+
+Next steps and tutorial for Unreal Engine 5.5:
+https://dev.epicgames.com/community/learning/tutorials/pLYl/unreal-engine-chaos-flesh-starfish-tutorial-5-5
