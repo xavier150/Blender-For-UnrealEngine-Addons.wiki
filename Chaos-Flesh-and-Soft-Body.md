@@ -1,4 +1,7 @@
-# Chaos Flesh with Skeletal Mesh
+Chaos Flesh provides high-quality, real-time simulation of deformable (soft) bodies in Unreal Engine. Unlike rigid body simulation, the shape of soft bodies can change during simulation based on their properties.
+
+### Chaos Flesh with Skeletal Mesh
+
 - You need a root bone at location Zero or the Kinematic Skeleton Constraint will not works.
 
 Next steps and tutorial for Unreal Engine 5.5:
