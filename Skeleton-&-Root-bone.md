@@ -1,20 +1,58 @@
-## Root Bone at Zero
-Depending you may have to use Zero Location and Rotation in Unreal Engine.  
-Here some preset to help you how place the root bone:
-In progress...
+# Root Bone at Zero
+Depending on your use case, you may need to set the root bone's location and rotation to zero in Unreal Engine.  
+Below are some presets to help you position the root bone correctly in Blender:
 
-## Add root bone
-By default Blender standard fbx I/O api exports the armature object as an root bone.  
-My addon remove this armature root bone by default. You can change this in Addon Preferences.
+**Note**: You will need to re-import the skeletal meshes and animations after every change.
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1f261c65-b3c1-4227-be99-fab2b5487031)
 
-You can also set the desired root bone name and scale.  
-Warning: If the name used is "Armature", Unreal Engine will remove the root bone.
+## Default Blender Root
+- **Head**: X=0, Y=0, Z=0  
+- **Tail**: X=0, Y=0, Z=1  
+- **Roll**: 0°  
 
-Please note you will have to re import the skeletal meshs and animations at every change.
+![Default Blender Root](https://github.com/user-attachments/assets/b55e6e89-0ad3-4d4f-8dca-9218be4e9370)
+
+
+### Result in Unreal Engine
+**Blender Standard**:  
+  - Rotation: (Pitch=0.0, Yaw=0.0, Roll=90.0)  
+
+  ![Blender Standard](https://github.com/user-attachments/assets/7fa1cbe0-e99d-4326-a329-b16f61223267)
+
+**UE Standard**:  
+  - Rotation: (Pitch=90.0, Yaw=-90.0, Roll=-90.0)  
+
+  ![UE Standard](https://github.com/user-attachments/assets/48fa2f85-b3fd-41a7-b046-390ddd9622d7)
+
+
+## Get Root at Zero (Blender Standard)
+- **Head**: X=0, Y=0, Z=0  
+- **Tail**: X=0, Y=1, Z=0  
+- **Roll**: 0°  
+
+![Blender Standard Root at Zero](https://github.com/user-attachments/assets/4e8aa34b-587e-4a1c-954b-61d0166064ff)
+
+
+
+## Get Root at Zero (UE Standard)
+- **Head**: X=0, Y=0, Z=0  
+- **Tail**: X=1, Y=0, Z=0  
+- **Roll**: 90°  
+
+![UE Standard Root at Zero](https://github.com/user-attachments/assets/0b117c8f-e064-441b-8050-8164176dfc17)
+
+
+
+## Add Root Bone Option (Not Recommended)
+By default, Blender's standard FBX I/O API exports the armature object as a root bone.  
+This addon removes the armature root bone by default. You can modify this behavior in the Addon Preferences:
+
+![Addon Preferences](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1f261c65-b3c1-4227-be99-fab2b5487031)
+
+You can also specify the desired root bone name and scale.  
+**Warning**: If the root bone is named "Armature," Unreal Engine will remove it.
 
 ## Notes
 - BFU Docs: [Unit Scale](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Unit-Scale)
 - BFU Docs: [UE Bone Structure and UE Mannequin](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/UE-Bone-Structure-and-UE-Mannequin)
-- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
+- For community support and discussions, join the Discord: [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa)
