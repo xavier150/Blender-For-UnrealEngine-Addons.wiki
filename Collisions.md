@@ -36,7 +36,7 @@ For example, in the image below the chair on the left has simple collision, and 
 ![](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
 
 ## Note
-- UE Docs: [Simple versus Complex Collision](dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
+- UE Docs: [Simple versus Complex Collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 
