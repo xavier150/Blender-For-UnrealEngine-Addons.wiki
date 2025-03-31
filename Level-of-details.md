@@ -33,9 +33,7 @@ HighDetail=(NumLODs=6,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTria
 ```
 
 # Creating your own Custom LOD Group
-In addition to standard LODs, you can also assign custom LOD Groups.  
-
-You can define your own LOD Groups in your project's config file:
+In addition to standard LOD Groups, you can also can define your own LOD Groups in your project's config file:
 
 1. Open `[YourProject]/Engine/Config/BaseEngine.ini`  
 2. Add or edit the `[StaticMeshLODSettings]` section like this:
