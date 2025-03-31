@@ -35,7 +35,10 @@ For example, in the image below the chair on the left has simple collision, and 
 
 ![](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
 
-More info here: [Simple versus Complex Collision](https://docs.unrealengine.com/5.0/en-US/simple-versus-complex-collision-in-unreal-engine/)
+## Note
+- UE Docs: [Simple versus Complex Collision](dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
+
 
 ## Asset Exemple
 - Download: [AssetsExample_Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collisions)
