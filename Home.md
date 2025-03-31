@@ -11,7 +11,7 @@
 ### Overview Pages
 - [Transform And Pivot Point](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Transform-And-Pivot-Point)
 - [Axis Transforms](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Axis-Transforms)
-- [Level of details](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Level-of-details)
+- [Level of details (Lods)](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Level-of-details)
 - [Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Collisions)
 - [Sockets](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Sockets)
 - [Cameras](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Cameras)
