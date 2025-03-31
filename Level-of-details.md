@@ -1,7 +1,7 @@
 LODs (Levels of Detail) are simplified versions of a 3D model that are automatically used at different distances from the camera.  
 The farther the object is, the lower the detail, which helps improve performance without noticeable visual loss.
 
-# Custom LODs  
+# Import custom LODs in Unreal Engine 
 The addon allows you to export and import custom LODs into Unreal Engine, but only for Static Meshes.
 
 1. For each object (All lods) you want to export, set the **Export Type** to **Export Recursive**.  
@@ -11,7 +11,7 @@ The addon allows you to export and import custom LODs into Unreal Engine, but on
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocLods.jpg"> 
 
-# Lod Groups
+# Set Lod Groups
 The addon also allows you to import into Unreal Engine a Static Mesh with custom Lod Groups.
 A LOD Group is a set of rules that controls how Levels of Detail (LODs) are generated and used for a Meshes in Unreal Engine.
 
