@@ -46,6 +46,9 @@ LODMaxDeviation=(0.0, 1.0, 3.0))
 ```
 You can then enter 'MyCustomGroup' as the **LOD Group** in Blender.
 
+## Notes
+- For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
+
 ## Asset Example
 
 - Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend)  
