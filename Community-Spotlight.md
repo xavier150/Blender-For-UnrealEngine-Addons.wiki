@@ -5,4 +5,5 @@ It means a lot to see how you experience my export addon, and I’d be thrilled 
 
 ***
 
-Camera Tracking From Blender To Unreal Engine -> https://www.youtube.com/watch?v=Ta0am2wC-SI
+- Camera Tracking From Blender To Unreal Engine -> https://www.youtube.com/watch?v=Ta0am2wC-SI
+- Blender To Unreal Export Guide by Maximus Prime -> https://i.imgur.com/5GI41hM.png
