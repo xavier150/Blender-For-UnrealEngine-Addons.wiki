@@ -1,4 +1,4 @@
-Depending your use it is possible to change the transformation axis for export.  
+Depending your use it is possible to change the transformation axis for export. (Only for FBX export)
 - Go in Object > General > Advanced Object Properties.
 - Check "Override Export Preset"
 - Uncheck "Use Space Transform"
