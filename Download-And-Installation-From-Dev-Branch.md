@@ -26,7 +26,7 @@ If you want to test the work in progress, you can try the development branch.
 
 	# ----------------------------------------------
 	# Configuration
-	current_only: bool = True # Set to build the addon for the curren blender version.
+	current_only: bool = True # Set to build the addon for the current blender version.
 
 	# Windows
 	windows_GitHubBlenderAddon_path_win: str = r"Z:/GitHub Repos/Blender Addons"
