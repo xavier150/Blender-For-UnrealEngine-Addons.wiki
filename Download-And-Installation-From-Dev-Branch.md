@@ -14,76 +14,43 @@ If you want to test the work in progress, you can try the development branch.
 5. Go to the Scripting workspace and create a new text file.
 6. Paste the following script:
 
-   ```python
-	# Run this script in Blender to generate and install the addon.
-	# Ensure the paths in `addon_directories` point to the correct addon directories.
-	# For more details, visit the GitHub repository: https://github.com/xavier150/BBAM
+```python
+# Run this script in Blender to generate and install the addon Blender-For-UnrealEngine.
+# Ensure the paths in `addon_directories` point to the correct addon directories.
+# For more details: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation-From-Dev-Branch
 
-	from pathlib import Path
-	import sys
-	import platform
-	import importlib.util
+from pathlib import Path
+import sys
+import importlib.util
 
-	# ----------------------------------------------
-	# Configuration
-	current_only: bool = True # Set to build the addon for the current blender version.
+# ----------------------------------------------
+# Configuration
+current_only: bool = True # Set to build the addon for the current blender version.
+addon_source_path: Path = Path("/home/bleuraven/Téléchargements/Blender-For-UnrealEngine-Addons-Dev/blender-for-unrealengine")
 
-	# Windows
-	windows_GitHubBlenderAddon_path_win: str = r"Z:/GitHub Repos/Blender Addons"
-	windows_MMVSOther_Path_win: str = r"M:/MMVS_ProjectFiles/Other"
+# ----------------------------------------------
+def install_addon(addon_path: Path):
+    script_path = addon_path / "bbam" / "exec" / "install_from_blender.py" # Path to the install script
+    
+    # Prepare arguments for the script
+    old_argv = sys.argv.copy()
+    sys.argv = [str(script_path), "--current_only", str(current_only)]
 
-	# Linux
-	linux_GitHubBlenderAddon_path: str = r"/mnt/ProjectWorkingFiles/GitHub Repos/Blender Addons"
-	linux_MMVSOther_Path: str = r"/media/bleuraven/Macro Micro VR Service/MMVS_ProjectFiles/Other"
+    # Run module
+    try:
+        spec = importlib.util.spec_from_file_location("install_from_blender", str(script_path))
+        if spec is None or spec.loader is None:
+            raise ImportError(f"Could not load spec or loader for {script_path}")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+    except Exception as e:
+        raise ImportError(f"Failed to execute module from {script_path}: {e}")
+    
+    # Restore original sys.argv
+    sys.argv = old_argv
 
-	# Detect the current operating system
-	current_system = platform.system()
-
-	if current_system == "Windows":
-		GitHubBlenderAddon_path = windows_GitHubBlenderAddon_path_win
-		MMVSOther_Path = windows_MMVSOther_Path_win
-	elif current_system == "Linux":
-		GitHubBlenderAddon_path = linux_GitHubBlenderAddon_path
-		MMVSOther_Path = linux_MMVSOther_Path
-	else:
-		raise OSError(f"Unsupported operating system: {current_system}")
-
-	# List of addon directories as relative paths
-	addon_directories = [
-		(GitHubBlenderAddon_path, r"Blender-For-UnrealEngine-Addons/blender-for-unrealengine"),
-	]
-	# ----------------------------------------------
-
-	def install_addon(
-		base_path: str,
-		relative_path: str
-	):
-		# Install or reinstall the addon
-		addon_path = Path(base_path) / relative_path
-		script_path = addon_path / "bbam" / "exec" / "install_from_blender.py"
-		
-		# Prepare arguments for the script
-		old_argv = sys.argv.copy()
-		sys.argv = [str(script_path), "--current_only", str(current_only)]
-
-		# Run module
-		try:
-			spec = importlib.util.spec_from_file_location("install_from_blender", str(script_path))
-			if spec is None or spec.loader is None:
-				raise ImportError(f"Could not load spec or loader for {script_path}")
-			module = importlib.util.module_from_spec(spec)
-			spec.loader.exec_module(module)
-		except Exception as e:
-			raise ImportError(f"Failed to execute module from {script_path}: {e}")
-		
-		# Restore original sys.argv
-		sys.argv = old_argv
-
-	for base_path, relative_path in addon_directories:
-		install_addon(base_path, relative_path)
-
-
-   ```
+install_addon(addon_source_path)
+```
 7. Update the variable 'dir' with the correct location and run the script to install.
 
    ![image](https://github.com/user-attachments/assets/ae7903ef-8154-414b-80e2-5c60334361f0)
