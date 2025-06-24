@@ -7,12 +7,21 @@
 ![image](https://user-images.githubusercontent.com/7216958/234403363-873fce65-bbbe-4108-890c-3bceae495ac0.png)
 
 # Import assets in Unreal engine (Interchange Pipline)
+
+## Static and Skeletal Meshs
 - For Static mesh assets you need tick **Combine Static Meshs**.
 - For Static mesh and Skeletal mesh assets you need untick **Recompute Normals** and **Recompute Tangents**.
+
+![Static and Skeletal Meshs Export](https://github.com/user-attachments/assets/2e461223-471a-45b7-8495-a2ca6b8643f4)
+
+
+## Animations
 - The animation assets should be imported after the skeletal mesh.
 - For animations assets tick **Import Only Animations** and select you Skeleton in Skeleton.
+- If you use glTF animation you should set the Animation Sample Rate with the Blender scene animation rate.
 
-![NewInterchangePipline](https://github.com/user-attachments/assets/7dc9083c-b54a-4a94-b4a6-9c8f3238af61)
+
+![Animation Export](https://github.com/user-attachments/assets/f009f368-d90e-4f2b-9b32-07d56bf7308f)
 
 
 # Import assets in Unreal engine (Old FBX Import)
