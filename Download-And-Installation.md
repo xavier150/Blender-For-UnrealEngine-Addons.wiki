@@ -3,10 +3,11 @@
 ## Download
 1. Download addon:
 
-| Version | Release log | Blender 2.7 | Blender 2.8 - 4.1 | Blender 4.2 | Blender 4.3 | Blender 4.4 |
-|---------|-------------|-------------|--------------------|-------------|-------------|-------------|
-| v4.3.12  | [Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.3.12) | <center>X</center> | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.12/unrealengine_assets_exporter_4.3.12-blender_2.8-4.1.zip) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.12/unrealengine_assets_exporter_4.3.12-blender_4.2.zip) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.12/unrealengine_assets_exporter_4.3.12-blender_4.3.zip) |[Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v4.3.12/unrealengine_assets_exporter_4.3.12-blender_4.4.zip) |
-| v2.3.3  | [Release log](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d) | [Download](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/download/v.0.2.3d/blender-for-unrealengine_2.7.zip) | <center>X</center> | <center>X</center> | <center>X</center> | <center>X</center> |
+
+| Version | Supported Blender Range | Supported Unreal Range | Release Post |
+|---------|------------------------|------------------------|--------------|
+| v4.4.0  | Blender 2.8 - 4.5 | UE4.26 to UE5.5 | **[Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.4.0)** |
+| v2.3.3  | Blender 2.6 - 2.7 | UE4.0 to UE4.27 | [Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d) |
 
 
 Or previous versions: [Releases page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases)
