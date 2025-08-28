@@ -6,7 +6,7 @@
 
 | Version | Supported Blender Range | Supported Unreal Range | Release Post |
 |---------|------------------------|------------------------|--------------|
-| v4.4.1  | Blender 2.8 - 4.5 | UE4.26 to UE5.5 | **[Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.4.1)** |
+| v4.4.2  | Blender 2.8 - 4.5 | UE4.26 to UE5.5 | **[Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.4.2)** |
 | v2.3.3  | Blender 2.6 - 2.7 | UE4.0 to UE4.27 | [Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d) |
 
 
