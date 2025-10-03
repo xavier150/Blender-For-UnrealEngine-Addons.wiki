@@ -27,5 +27,6 @@ And paste directly in your skeletal mesh.
 
 For the moment it is not possible to import the sockets directly with the Skeletal Mesh so you need use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
 
-## Asset Exemple
-- Download: [AssetsExample_Socket.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Socket.blend)
+## Asset Example
+- Download: [AssetsExample_Socket_glTF.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Socket_glTF.blend) for glTF exports.
+- Download: [AssetsExample_Socket_fbx.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Socket_fbx.blend) for FBX exports.
