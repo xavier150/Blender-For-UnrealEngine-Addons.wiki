@@ -10,8 +10,8 @@ Exporting with collection will only export your collection like a StaticMesh.
 ## Note
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Exemple
-A file with a city scene for test collections.
+## Asset Example
+A file with a city scene to test collections.
 (City data from [OpenStreetMap](https://www.data.gouv.fr/fr/organizations/openstreetmap/))
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collections_preview.jpg">

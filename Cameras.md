@@ -1,5 +1,5 @@
 
-It is possible to import camera into Unreal Engine including all tracks like FocalLength or F-stop.  
+It is possible to import cameras into Unreal Engine including all tracks like FocalLength or F-stop.  
 You can use copy/paste or import script for animated cameras.
 
 ## Import with copy/paste
@@ -8,7 +8,7 @@ You can copy/paste cameras with the buttons: "Copy active camera for Unreal" or 
 ![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
 
 ## Prepare assets for import script.
-If you want animated camera you need use import script for create an sequencer.
+If you want animated cameras, you need to use the import script to create a sequencer.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ImportAssetDocSequencerScriptExample.gif">
 
 1. Select the camera you want to export.
@@ -48,7 +48,7 @@ This option is enabled by default but can be disabled in the addon preferences.
 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Exemple
+## Asset Example
 - Download: 
 - [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Cameras.blend)
 - [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CamerasDepthOfField.blend)

@@ -1,12 +1,12 @@
 # Modular skeletal mesh
-In the case you need to export several skeletal meshs with the same skeleton you can use modular skeletal meshs options.  
+In the case you need to export several skeletal meshes with the same skeleton, you can use modular skeletal mesh options.  
 
 
-### Every Meshs
-Export one skeletal mesh for every child meshs of the armature.
+### Every Mesh
+Export one skeletal mesh for every child meshes of the armature.
 
 1. In Object -> General -> Modular Skeletal Mesh.
-2. Set "Modular Skeletal Mesh Mode" to Every Meshs  
+2. Set "Modular Skeletal Mesh Mode" to Every Mesh  
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/39763c77-0f22-49f0-bfe0-f79f1cd6acc2)
 
@@ -19,8 +19,8 @@ Export and here the result:
 Export specified mesh parts.  
 1. In Object -> General -> Modular Skeletal Mesh.
 2. Set "Modular Skeletal Mesh Mode" to Specified Parts
-3. Click on the first [+] button for add an new part.
-4. Click on the second [+] button for add an new object or collection to your part.  
+3. Click on the first [+] button to add a new part.
+4. Click on the second [+] button to add a new object or collection to your part.  
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c6f4d6b5-d332-46d8-a41b-7be54a6afe35)
 
@@ -30,5 +30,5 @@ Export and here the result:
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Exemple
+## Asset Example
 - Download: [AssetsExample_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_ModularExport.blend)

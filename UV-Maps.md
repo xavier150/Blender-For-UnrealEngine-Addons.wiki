@@ -19,7 +19,7 @@ This is useful if you use UVProject Modifier in Blender.
 With correct button in Tools > UV Map  
 ![Fix Extreme UV Scale button](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/dfdb63c7-552e-402d-8479-316286993ec1)
 
-With auto correct at export (Make export slower)  
+With auto correct at export (Makes export slower))  
 ![image](https://user-images.githubusercontent.com/7216958/209090993-691818b7-e628-48a6-900c-050dcf327b89.png)
 
 Result  
@@ -33,7 +33,7 @@ Result
 - BFU Docs: [Generate UV Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Generate-UV-Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Exemple
+## Asset Example
 Download: 
 - [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LightMap.blend)
 - [AssetsExample_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_UVForLightMapGenerate.blend)

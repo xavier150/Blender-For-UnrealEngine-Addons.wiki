@@ -1,8 +1,8 @@
-Functionaity added in v0.4.2.  
-Thanks so much [SAM-tak](https://github.com/SAM-tak) for they works -> [Support exporting UE mannequin bone coordinate](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175)
+Functionality added in v0.4.2.  
+Thanks so much [SAM-tak](https://github.com/SAM-tak) for their work -> [Support exporting UE mannequin bone coordinate](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175)
 
 ## Export custom properties animation to Curves UE readable
-You need use "UE Standard" and Export Custom Properties to have the custom properties recognized in Unreal Engine
+You need to use "UE Standard" and Export Custom Properties to have the custom properties recognized in Unreal Engine
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c37bdd51-74f1-4066-83e8-c93dd97e922e)
 
 Result:
@@ -13,16 +13,16 @@ Result:
 ## Note
 - Custom properties that can be recognized as Curve Value in UE need to be set on Pose Bone, not Object.
 
-- Blender use max and min in the property don't forget to update the limits values.  
+- Blender uses max and min in the property, don't forget to update the limits values.  
 ![ClampedEUCurve](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b8e203f4-e20f-4dd2-afe4-00fe2774b707)
 
-- For the moment only the Float custom propertys are supported.
-You can drive float propertys that should be exported with non float propertys.
+- For the moment only the Float custom properties are supported.
+You can drive float properties that should be exported with non float properties.
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/008f5954-c158-4050-b10f-43ccda23bf3a)
 
 
 
-## Asset Exemple
+## Asset Example
 - Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/40dd582c-248e-4695-b8e1-4964d590fb32)

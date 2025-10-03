@@ -1,6 +1,6 @@
-It is possible in Blender like on some real cameras to offset the camera using Shift X/Y in camera data for get this effect.  
+It is possible in Blender, like on some real cameras, to offset the camera using Shift X/Y in camera data to get this effect.  
 ![BlenderCameraShift](https://user-images.githubusercontent.com/7216958/235893007-1c5440a1-2163-4639-a3c2-ecf304ea1f3d.gif)
-It not an rotation is a shift. Exemple of use: https://youtu.be/b1rUuvH3fs8
+It's not a rotation, it's a shift. Example of use: https://youtu.be/b1rUuvH3fs8
 
 This effect is unfortunately not supported in Unreal Engine by default. 
 
@@ -8,7 +8,7 @@ To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tool
 
 ## ArchViz Tools
 The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.  
-My plugin support it, you just need set the camera type as "Archvis".  
+My plugin supports it, you just need to set the camera type as "Archvis".  
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/ef568de5-d944-44be-98d7-06c56690029d)
 Result in sequencer.
@@ -18,11 +18,11 @@ Result in sequencer.
 
 
 ## Post Process trick (Not recommended)
-The post process trick is a bad way because you will lost optimisation, quality and you need animate the shift you self.
+The post process trick is a bad way because you will lose optimization, quality, and you need to animate the shift yourself.
 
 - Duplicate your camera
 - Reset the shift values
-- And move the focal lenght away so that the previous camera is visible in the new camera  
+- And move the focal length away so that the previous camera is visible in the new camera  
 
 ![CameraUpdate](https://user-images.githubusercontent.com/7216958/235896346-26524260-2a06-4e08-ab4f-20b54078da5a.png)
 
@@ -31,7 +31,7 @@ Now all you have to do is reproduce the effect in Unreal Engine with a process m
 ![image](https://user-images.githubusercontent.com/7216958/235920297-a084039c-c11a-4b16-ad3e-1e831f0c64a7.png)
 - Create an instance that you apply to your camera post process.  
 ![image](https://user-images.githubusercontent.com/7216958/235903659-f323e838-a350-4ac9-b8ee-312c55bdaedf.png)
-- And now set the material instance propertys to replicate the shift effect.
+- And now set the material instance properties to replicate the shift effect.
 
 Here the result:  
 ![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
@@ -59,7 +59,7 @@ The value I need set in my post process material:
 
 ![image](https://user-images.githubusercontent.com/7216958/235918897-6e7b569c-d04d-420e-9ab0-b7899831dced.png)
 
-## Asset Exemple
+## Asset Example
 - Download: 
 - [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Cameras.blend)
 - [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CamerasDepthOfField.blend)

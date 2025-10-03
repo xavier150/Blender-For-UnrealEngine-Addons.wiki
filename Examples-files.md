@@ -1,7 +1,7 @@
-I do some example files for do my tests and for show how this work. You can download it and use it if you want!
+I do some example files to do my tests and to show how this works. You can download it and use it if you want!
 
 # Modular pack
-A file with modular parts for show how export assets.
+A file with modular parts to show how to export assets.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_ModularExport_preview.jpg">
 
@@ -10,7 +10,7 @@ A file with modular parts for show how export assets.
 
 
 # Car scene with sequencer
-A file with a car scene for test sequencer.
+A file with a car scene to test sequencer.
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene_preview.gif">
 
@@ -18,7 +18,7 @@ A file with a car scene for test sequencer.
 - Video: [How Import Blender camera to Unreal Sequencer](https://youtu.be/Xx_9MQu2EkM)
 
 # City parts in collections
-A file with a city scene for test collections.
+A file with a city scene to test collections.
 (City data from [OpenStreetMap](https://www.data.gouv.fr/fr/organizations/openstreetmap/))
 
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collections_preview.jpg">
@@ -33,4 +33,4 @@ A car hit physical objects and exported using Alembic.
 
 # Other
 
-You can found other files in [Examples Folders](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/tree/release/docs/Examples)
+You can find other files in [Examples Folders](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/tree/release/docs/Examples)

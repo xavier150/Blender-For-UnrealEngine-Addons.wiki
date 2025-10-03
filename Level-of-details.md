@@ -18,7 +18,7 @@ A LOD Group is a set of rules that controls how Levels of Detail (LODs) are gene
 1. Select the object you want to export and set the **Export Type** to **Export Recursive**.  
 2. Go in **Object → Misc → LOD**, check **LOD Group** and set the text value with the lod group you want to use.
 
-You can found details about the default Lod Groups in `[UnrealEngineInstallPath]/Engine/Config/BaseEngine.ini`  
+You can find details about the default Lod Groups in `[UnrealEngineInstallPath]/Engine/Config/BaseEngine.ini`  
 In section `[StaticMeshLODSettings]`
 
 ```ini
@@ -33,7 +33,7 @@ HighDetail=(NumLODs=6,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTria
 ```
 
 # Creating your own Custom LOD Group
-In addition to standard LOD Groups, you can also can define your own LOD Groups in your project's config file:
+In addition to standard LOD Groups, you can also define your own LOD Groups in your project's config file:
 
 1. Open `[YourProject]/Engine/Config/BaseEngine.ini`  
 2. Add or edit the `[StaticMeshLODSettings]` section like this:

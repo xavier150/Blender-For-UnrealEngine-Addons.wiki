@@ -1,6 +1,6 @@
-Thanks so much [SAM-tak](https://github.com/SAM-tak) for they works -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175
+Thanks so much [SAM-tak](https://github.com/SAM-tak) for their work -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175
 
-This addon include a modified version of the Blender standard fbx I/O api, instead of using the original one.
+This addon includes a modified version of the Blender standard fbx I/O api, instead of using the original one.
 
 ## UE Mannequin
 Basically, the X-axis positive direction is the bone direction, but the right side of the body is inverted on all axes compared to the corresponding left side.
@@ -12,13 +12,13 @@ Also, for some reason, the thigh bone and calf bone have the opposite direction 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/34da5d65-54ee-4a70-9d80-fc177b042cd0)  
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/d8ec3b7b-7c79-479d-9738-eeb29e490ec9)  
 
-hus, depending on the part, the correspondence between the bone direction and the transform coordinate axis is different, and it is difficult to handle in Blender, where you cannot set the bone direction and transform coordinate axis independently.
+Thus, depending on the part, the correspondence between the bone direction and the transform coordinate axis is different, and it is difficult to handle in Blender, where you cannot set the bone direction and transform coordinate axis independently.
 
 ## New export options
 
 ![image](https://github.com/user-attachments/assets/b10bc03b-e2d4-4ec1-a8c2-560a11217244)
 
-First you need to set tht export procedure to UE Standard
+First you need to set the export procedure to UE Standard
 
 ### Revert direction of symmetry right side bones
 As described above, in UE, the right side bones are inverted on all axes compared to the left side, so this is an option to invert the coordinate axes of the right side bones.

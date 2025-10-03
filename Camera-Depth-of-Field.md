@@ -1,7 +1,7 @@
 ## Unit Scale issue
-For export to Unreal Engine it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.  
-In the case of cameras it will also be necessary to scale the Depth of Field variables as Focal Length and F-Stop.  
-In addon preferance you can choose to rescale DOF vars at the export with unit scale.  
+For export to Unreal Engine, it is recommended to set scene Unit Scale at 0.01 and therefore to scale your objects and environments.  
+In the case of cameras, it will also be necessary to scale the Depth of Field variables such as Focal Length and F-Stop.  
+In addon preferences, you can choose to rescale DOF vars at the export with unit scale.  
 
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b1bd5b4c-33cf-4e3c-a671-d0e2f1b76481)
 
@@ -32,7 +32,7 @@ Aperture: 0.2
 ```
 ![0001](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/52f1777b-b7cd-49c4-a879-7dc208121351)
 
-Unit scale at 0.01 and bigger values but keep the same result in Blender and Unreal Enngine. <-- RECOMMENDED
+Unit scale at 0.01 and bigger values but keep the same result in Blender and Unreal Engine. <-- RECOMMENDED
 ```
 [Blender]
 Focus Distance: 1600.0 (16m)
@@ -64,7 +64,7 @@ Aperture: 0.2
 ```
 ![0003](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/20b02ff2-7e8c-4f23-97fa-e864cea64234)
 
-## Asset Exemple
+## Asset Example
 - Download: 
 - [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Cameras.blend)
 - [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CamerasDepthOfField.blend)

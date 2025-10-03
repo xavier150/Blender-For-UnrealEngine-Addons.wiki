@@ -1,4 +1,4 @@
-We will see how to prepare and export an assets.
+We will see how to prepare and export the assets.
 
 ## Prepare assets
 
@@ -10,8 +10,8 @@ We will see how to prepare and export an assets.
 
 
 5. Now repeat the task for all the objects you want to export.  
-Please note each object having the property "Export Recursive" will export with all its children in a Fbx file.  
-If you don't want to export a child select it and set Export Type to "Not Exported"
+Please note, each object with the property "Export Recursive" will export with all its children in a Fbx file.  
+If you don't want to export a child, select it and then set Export Type to "Not Exported"
 
 
 

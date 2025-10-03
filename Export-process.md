@@ -3,7 +3,7 @@
 1. Open the Export panel.
 	- You can choose the type of object to export.
 2. Click on Check potential errors button.
-	- This will update all hierarchy name, correct the bad properties and show the potential errors.
+	- This will update all hierarchy names, correct the bad properties and show the potential errors.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocPotentialErrors.jpg">
 3. Now click on the Export for UnrealEngine 4 button.
 	- Animations, Poses and cameras can take a long time to export.

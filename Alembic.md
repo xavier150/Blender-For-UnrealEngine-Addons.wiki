@@ -9,13 +9,13 @@ Alembic export and import can take a lot of time.
 
 
 # Import Alembic assets in Unreal engine using Python
-- After export Alembic copy the Import Script.  
+- After exporting Alembic, copy the Import Script.  
 ![image](https://user-images.githubusercontent.com/7216958/216161521-8e6a27bb-f55f-4964-a45c-56d26049d660.png)
 - Paste and run it in Unreal Engine.  
 ![image](https://user-images.githubusercontent.com/7216958/216166543-792bc282-6ca6-489a-991a-d29c0babfd80.png)
 
-To avoid visibility issue you can create an Physics Asset.
-- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
+To avoid visibility issues, you can create a Physics Asset.
+- Right click on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
 ![image](https://user-images.githubusercontent.com/7216958/216168305-9b6624ed-02b6-4bf1-b8d0-3af56906c7b8.png)
 
 
@@ -35,11 +35,11 @@ Alembic example:
 ![ImportAssetDocAlembicExample](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c52c6a9a-5069-4760-8541-303b84c35810)
 
 
-To avoid visibility issue you can create an Physics Asset.
-- Right clic on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
+To avoid visibility issues, you can create a Physics Asset.
+- Right click on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
 ![image](https://user-images.githubusercontent.com/7216958/216168305-9b6624ed-02b6-4bf1-b8d0-3af56906c7b8.png)
 
-## Asset Exemple
+## Asset Example
 - Download: [AssetsExample_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Alembic.blend)
 
 ![AlembicExportForUnrealEngine_Gif](https://user-images.githubusercontent.com/7216958/216207412-10a327d6-4614-4cd4-9395-e8a8795405d6.gif)
