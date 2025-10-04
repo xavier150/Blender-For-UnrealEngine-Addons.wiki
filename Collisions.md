@@ -24,6 +24,9 @@ In the collisions settings you can chose if you want keep the original geometry 
 <img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
 <img width="909" height="428" alt="image" src="https://github.com/user-attachments/assets/5b4667e3-4486-4e85-9894-aa57e1503583" />
 
+Here en example video: https://youtu.be/pfeWQfl3ACs
+
+
 # Collision Complexity
 
 Simple versus Complex Collision Reference about collision complexity flags and when to use them.
@@ -44,7 +47,7 @@ Use Complex Collision As Simple | This means that if a simple query is requested
 
 For example, in the image below the chair on the left has simple collision, and when the Pawn above it falls onto it, it will slide off the large angled surface that covers the seat. However; the chair on the right is using Use Complex Collision As Simple, and when the Pawn above it falls, it will land on the seat of the chair and stay there.
 
-![](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
+![SimpleVsComplex](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
 
 ## Notes
 - UE Docs: [FBX Collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine)
