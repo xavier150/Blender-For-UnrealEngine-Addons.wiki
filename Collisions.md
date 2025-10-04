@@ -1,5 +1,10 @@
 # Collisions
 
+<img width="844" height="518" alt="image" src="https://github.com/user-attachments/assets/e6631bb7-07cf-4d2e-a22a-de5fe1768350" />
+<img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
+
+
+
 It is possible to create collisions (StaticMesh) for your Assets directly in Blender.
 
 1. Create a new mesh, it will be your collider shape. 
