@@ -1,22 +1,28 @@
 # Collisions
 
-<img width="844" height="518" alt="image" src="https://github.com/user-attachments/assets/e6631bb7-07cf-4d2e-a22a-de5fe1768350" />
-<img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
-
-
-
+# Create Collisions in Blender
 It is possible to create collisions (StaticMesh) for your Assets directly in Blender.
 
+1. Select the mesh you want to add a collision to.
+2. Go in Unreal Engine Panel > Object > Collisions.
+3. Click "Create [Type] Collision from selection". (This will add created a child object that will be recognized as a collider by Unreal Engine.)
+<img width="844" height="518" alt="image" src="https://github.com/user-attachments/assets/e6631bb7-07cf-4d2e-a22a-de5fe1768350" />
+
+You can also directly convert an existing object to a collider.
 1. Create a new mesh, it will be your collider shape. 
 	- An asset can contain multiple collider shapes but each collider must use a different object.
 2. Select your collider Shape(s) and at the end select the owner object.
-3. Open Collisions and Sockets panel and click on the appropriate button to convert the selection to either collider (Converted colliders are green and now the child of the asset). 
-	- About StaticMeshes: [collision docs](https://docs.unrealengine.com/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#collision).
+3. Go in Unreal Engine Panel > Object > Collisions.
+4. Click "Convert to [Type]" (This will convert the selected object to collision except the last selected that the collision owner).
 	- If you want to create a capsule, use 2 spheres in the same object.  
           <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollisionCapsule.gif">
 	- If a "Not exported" child contains a collider, the collider will not be exported as the child.
-	- If you change the name of the object that contains the collider, you will need to click on the Check potential errors button to update hierarchy name of all the colliders and sockets.
+	- If you change the name of the object that contains the collider, you will need to click on the Check potential errors button to update hierarchy name of all the colliders.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollision.jpg">
+
+In the collisions settings you can chose if you want keep the original geometry and if you want use world space for specific colliders like the Box.
+<img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
+<img width="909" height="428" alt="image" src="https://github.com/user-attachments/assets/5b4667e3-4486-4e85-9894-aa57e1503583" />
 
 # Collision Complexity
 
@@ -41,6 +47,8 @@ For example, in the image below the chair on the left has simple collision, and 
 ![](https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/SimpleVsComplex/exImage.png)
 
 ## Notes
+- UE Docs: [Static Mesh Collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine)
+- UE Docs: [Interchange Collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/interchange-import-reference-in-unreal-engine)
 - UE Docs: [Simple versus Complex Collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
