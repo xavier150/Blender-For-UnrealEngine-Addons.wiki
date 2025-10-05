@@ -20,6 +20,7 @@ You can also directly convert an existing object to a collider.
 	- If you change the name of the object that contains the collider, you will need to click on the Check potential errors button to update hierarchy name of all the colliders.
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollision.jpg">
 
+### Collision Settings
 In the collisions settings you can chose if you want keep the original geometry and if you want use world space for specific colliders like the Box.
 <img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
 <img width="909" height="428" alt="image" src="https://github.com/user-attachments/assets/5b4667e3-4486-4e85-9894-aa57e1503583" />
