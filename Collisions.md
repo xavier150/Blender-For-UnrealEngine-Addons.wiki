@@ -26,6 +26,21 @@ In the collisions settings you can chose if you want keep the original geometry 
 
 Here en example video: https://youtu.be/pfeWQfl3ACs
 
+### Note about the box algorithms
+To be detected as collider in Unreal Engine the box must be perfect box. So when you create a box collider or convert a mesh as box the addon will create a minimal bounding box.
+For this the addon use two algorithms:
+- Principal Component Analysis (PCA) oriented bounding box  
+	very fast and in the most of cases this algorithm give very good results.  
+	But you need to align your mesh with local axis or world axis when use world space or you will have this kind of result:  
+	<img width="561" height="239" alt="image" src="https://github.com/user-attachments/assets/06c83974-48db-4c4b-8360-0ac279de015c" />
+
+- Minimum Volume Bounding Box (MVBB) computation  
+	This algorithm always give the perfect bounding box but it is exponential slower with the number of faces...
+	- 6 faces: <0MS
+	- 56 faces: ~0.1MS
+	- 4000 faces: 92 seconds...  
+	<img width="496" height="212" alt="image" src="https://github.com/user-attachments/assets/d9a986a9-9b6c-4dd2-94d6-6891a8a09c79" />
+
 
 # Collision Complexity
 
