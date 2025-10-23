@@ -13,6 +13,9 @@ We will see how to prepare and export the assets.
 Please note, each object with the property "Export Recursive" will export with all its children in a Fbx file.  
 If you don't want to export a child, select it and then set Export Type to "Not Exported"
 
+Note: You can hold **Alt** and **left-click** on the field when changing a value, this applies the change to all selected objects, not just the active one.  
+So **Alt** and **left-click** on the "Export Type" then click "Export Recursive" will set all selected objects to "Export Recursive".
+
 
 
 
