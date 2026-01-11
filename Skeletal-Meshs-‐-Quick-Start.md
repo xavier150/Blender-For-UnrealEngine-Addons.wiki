@@ -3,7 +3,7 @@ We will see how to prepare and export the assets.
 ## Prepare assets
 
 1. Select the Armature you want to export.
-2. Open the Tool panel in 3D View (T), enlarge it.
+2. Open the Sidebar panel in 3D View (N), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".  
 ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/6355b08b-d362-4f15-894c-3c5322fa6644)  

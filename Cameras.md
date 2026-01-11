@@ -12,7 +12,7 @@ If you want animated cameras, you need to use the import script to create a sequ
 <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ImportAssetDocSequencerScriptExample.gif">
 
 1. Select the camera you want to export.
-2. Open the Tool panel in 3D View (T), enlarge it.
+2. Open the Sidebar panel in 3D View (N), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".
 5. Repeat this step for all the cameras you want to export.

@@ -3,7 +3,7 @@ We will see how to prepare and export the assets.
 ## Prepare assets
 
 1. Select the object you want to export.
-2. Open the Tool panel in 3D View (T), enlarge it.
+2. Open the Sidebar panel in 3D View (N), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".  
 ![image](https://user-images.githubusercontent.com/7216958/235932648-e07a19a5-8155-4114-81e1-f9ed47c70f99.png)
