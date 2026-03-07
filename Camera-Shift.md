@@ -4,7 +4,12 @@ It's not a rotation, it's a shift. Example of use: https://youtu.be/b1rUuvH3fs8
 
 This effect is unfortunately not supported in Unreal Engine by default. 
 
-To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tools or trick the shift with an Post Process.
+To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tools or trick the shift with a Post Process.
+
+## Native support in Unreal Engine 5.5 (In progress)
+Unreal Engine added support for camera shift in version 5.5.
+It is possible to use SensorVerticalOffset and SensorHorizontalOffset to control camera shift in Unreal Engine.
+I will add the support for it in the next version of the addon!
 
 ## ArchViz Tools
 The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.  
@@ -14,10 +19,7 @@ My plugin supports it, you just need to set the camera type as "Archvis".
 Result in sequencer.
 ![CameraShift_2](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/28f37108-1822-4d92-a9f8-0c0b8f51604f)
 
-
-
-
-## Post Process trick (Not recommended)
+## Post Process trick (Old method, not recommended)
 The post process trick is a bad way because you will lose optimization, quality, and you need to animate the shift yourself.
 
 - Duplicate your camera
