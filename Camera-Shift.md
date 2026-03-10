@@ -6,12 +6,15 @@ This effect is unfortunately not supported in Unreal Engine by default.
 
 To reproduce this effect in Unreal Engine it is possible to use the ArchViz Tools or trick the shift with a Post Process.
 
-## Native support in Unreal Engine 5.5 (In progress)
-Unreal Engine added support for camera shift in version 5.5.
+## Native support
+Unreal Engine added support for camera shift in version 5.5. 
 It is possible to use SensorVerticalOffset and SensorHorizontalOffset to control camera shift in Unreal Engine.
-I will add the support for it in the next version of the addon!
+I updated my addon to support it, you need to use at least version 4.4.5.
 
-## ArchViz Tools
+Result in sequencer.
+![CameraShift_2](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/28f37108-1822-4d92-a9f8-0c0b8f51604f)
+
+## ArchViz Tools (Old method, not recommended)
 The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.  
 My plugin supports it, you just need to set the camera type as "Archvis".  
 
@@ -39,7 +42,7 @@ Here the result:
 ![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
 Note: Since the post process will literally zoom you will have to render with a higher resolution so as not to lose definition.
 
-## Math part
+## Post Process math part
 
 If you want to have perfect precision you will have to do a little math, here is what I did in my case.
 Property in my old camera: 
