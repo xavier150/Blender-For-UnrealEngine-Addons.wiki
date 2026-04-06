@@ -1,4 +1,4 @@
-# Modular skeletal mesh
+﻿# Modular skeletal mesh
 In the case you need to export several skeletal meshes with the same skeleton, you can use modular skeletal mesh options.  
 
 
@@ -30,5 +30,8 @@ Export and here the result:
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
-- Download: [AssetsExample_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_ModularExport.blend)
+## Example Files
+- Download: [Example_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_ModularExport.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+

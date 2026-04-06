@@ -1,4 +1,4 @@
-Unreal Engine can auto generate Light Maps UVs using the first UV map of you mesh.  
+﻿Unreal Engine can auto generate Light Maps UVs using the first UV map of you mesh.  
 
 ![Auto Generate Light Maps](images/generate-uv-light-maps/auto_generate_light_maps.png)
 
@@ -39,7 +39,9 @@ Hand UV Map|Smart UV Poject|Lightmap Pack
 - BFU Docs: [Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Exemple
+## Example Files
 Download: 
-- [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LightMap.blend)
-- [AssetsExample_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_UVForLightMapGenerate.blend)
+- [Example_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LightMap.blend)
+- [Example_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_UVForLightMapGenerate.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)

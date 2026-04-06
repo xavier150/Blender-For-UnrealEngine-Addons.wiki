@@ -1,4 +1,4 @@
-Functionality added in v0.4.2.  
+﻿Functionality added in v0.4.2.  
 Thanks so much [SAM-tak](https://github.com/SAM-tak) for their work -> [Support exporting UE mannequin bone coordinate](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175)
 
 ## Export custom properties animation to Curves UE readable
@@ -22,11 +22,15 @@ You can drive float properties that should be exported with non float properties
 
 
 
-## Asset Example
-- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CustomCurves.blend)
+## Example Files
+- [Example_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CustomCurves.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
 
 ![Asset Example Preview](images/custom-properties/asset_example_preview.png)
 Blender test file curves:
 ![Blender Test File Curves](images/custom-properties/blender_test_file_curves.png)
 Result in Unreal:
 ![Result In Unreal](images/custom-properties/result_in_unreal.png)
+
+

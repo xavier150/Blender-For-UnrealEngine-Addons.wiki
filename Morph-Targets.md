@@ -1,4 +1,4 @@
-# Shape keys to Morph Targets
+﻿# Shape keys to Morph Targets
 The shape keys need to use a driver linked to a bone property in the armature to be detected in the animation.
 
 Additionally, since the shape keys are part of the mesh, the mesh needs to be exported with the skeletal animations.  
@@ -10,10 +10,13 @@ If you want to reduce the export and import time you can use a dummy mesh like a
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
+## Example Files
 
-- Download: [AssetsExample_MorphTargets.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_MorphTargets.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_MorphTargets.blend">
+- [Example_MorphTargets.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_MorphTargets.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_MorphTargets.blend">
   <img src="images/morph-targets/morph_targets_example_preview.jpg" width="50%">
 
 </a>
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+

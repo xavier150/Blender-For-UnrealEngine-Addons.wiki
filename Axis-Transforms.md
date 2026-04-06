@@ -1,4 +1,4 @@
-Depending on your use, it is possible to change the transformation axis for export. (Only for FBX export)
+﻿Depending on your use, it is possible to change the transformation axis for export. (Only for FBX export)
 - Go in Object > General > Advanced Object Properties.
 - Check "Override Export Preset"
 - Uncheck "Use Space Transform"
@@ -15,6 +15,8 @@ Depending on your use, it is possible to change the transformation axis for expo
 ### Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
-- Download: 
-- [AssetsExample_ExportAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_ExportAxis.blend)
+## Example Files
+- [Example_ExportAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_ExportAxis.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+

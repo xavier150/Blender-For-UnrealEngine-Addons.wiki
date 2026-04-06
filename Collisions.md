@@ -1,4 +1,4 @@
-# Collisions
+﻿# Collisions
 
 # Create Collisions in Blender
 It is possible to create collisions (StaticMesh) for your Assets directly in Blender.
@@ -72,5 +72,9 @@ For example, in the image below the chair on the left has simple collision, and 
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 
-## Asset Example
-- Download: [AssetsExample_Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Collisions)
+## Example Files
+- Download: [Example_Collisions.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Collisions.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+
+

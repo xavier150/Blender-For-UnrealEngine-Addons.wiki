@@ -1,4 +1,4 @@
-# Light Maps
+﻿# Light Maps
 You can specify how the light map resolution will be generated
 <img src="images/light-maps/export_asset_doc_light_map_type.jpg">
 - Default: Has no effect on light maps
@@ -16,5 +16,8 @@ This value will then be used to calculate the lightmap taking into account the s
 - BFU Docs: [Generate UV Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Generate-UV-Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
-- Download: [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LightMap.blend)
+## Example Files
+- Download: [Example_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LightMap.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+

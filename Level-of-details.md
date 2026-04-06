@@ -1,4 +1,4 @@
-LODs (Levels of Detail) are simplified versions of a 3D model that are automatically used at different distances from the camera.  
+﻿LODs (Levels of Detail) are simplified versions of a 3D model that are automatically used at different distances from the camera.  
 The farther the object is, the lower the detail, which helps improve performance without noticeable visual loss.
 
 # Import custom LODs in Unreal Engine 
@@ -49,16 +49,20 @@ You can then enter 'MyCustomGroup' as the **LOD Group** in Blender.
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
+## Example Files
 
-- Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Lod.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Lod.blend">
+- [Example_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Lod.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Lod.blend">
   <img src="images/level-of-details/lod_example_preview.jpg" width="50%">
 
 </a>
 
-- Download: [AssetsExample_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LodGroup.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LodGroup.blend">
+- [Example_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LodGroup.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LodGroup.blend">
   <img src="images/level-of-details/lod_group_example_preview.jpg" width="50%">
 </a>
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+
+
 

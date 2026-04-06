@@ -1,4 +1,4 @@
-# Export collection like a StaticMesh
+﻿# Export collection like a StaticMesh
 Exporting with collection will only export your collection like a StaticMesh.
 
 1. Open the Sidebar panel in 3D View (N), enlarge it, open Unreal engine main panel and go to the Collection Properties panel.
@@ -10,11 +10,15 @@ Exporting with collection will only export your collection like a StaticMesh.
 ## Note
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
+## Example Files
 A file with a city scene to test collections.
 (City data from [OpenStreetMap](https://www.data.gouv.fr/fr/organizations/openstreetmap/))
 
 ![Assets Example Collections Preview](images/examples/assets_example_collections_preview.jpg)
 
-- Download: [AssetsExample_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Collections.blend)
+- Download: [Example_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Collections.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+
+
 

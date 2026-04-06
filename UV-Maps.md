@@ -1,4 +1,4 @@
-### Detail About UV Maps
+﻿### Detail About UV Maps
 The number of UV maps you can use is limited.
 
 - **8** for In Blender.
@@ -33,7 +33,10 @@ Result
 - BFU Docs: [Generate UV Light Maps](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Generate-UV-Light-Maps)
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
-## Asset Example
+## Example Files
 Download: 
-- [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LightMap.blend)
-- [AssetsExample_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_UVForLightMapGenerate.blend)
+- [Example_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LightMap.blend)
+- [Example_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_UVForLightMapGenerate.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+

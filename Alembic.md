@@ -1,4 +1,4 @@
-# Alembic animation
+﻿# Alembic animation
 Alembic export and import can take a lot of time.
 1. Select the asset you want to export (Armature with child or Mesh).
 2. Set the Export type property to "Export recursive".
@@ -39,8 +39,10 @@ To avoid visibility issues, you can create a Physics Asset.
 - Right click on the Skeletal Mesh -> Create -> Physics Asset -> Create and Assign  
 ![New Physics Asset](images/alembic/new_physics_asset.png)
 
-## Asset Example
-- Download: [AssetsExample_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Alembic.blend)
+## Example Files
+- [Example_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Alembic.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
 
 ![Alembic Export For Unreal Engine](images/alembic/alembic_export_for_unreal_engine.gif)
 
@@ -48,3 +50,4 @@ To avoid visibility issues, you can create a Physics Asset.
 Nice to see about Alembic animation:
 - Introduction to Alembic | Live Training | Unreal Engine - https://youtu.be/rDHxxk0y2D4
 - Light and Shadow - https://polycount.com/discussion/185297/light-and-shadow-for-an-alembic-object-need-help
+

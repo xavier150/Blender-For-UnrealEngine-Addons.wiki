@@ -1,4 +1,4 @@
-Like cameras, it is possible to import splines into Unreal Engine.
+﻿Like cameras, it is possible to import splines into Unreal Engine.
 You can use copy/paste
 
 ## Import with copy/paste
@@ -23,8 +23,11 @@ Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engi
 ![Simple Spline Edit](images/curve-spline/simple_spline_edit.gif)
 
 
-## Asset Example
-- Download: 
-- [AssetsExample_Splines.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Splines.blend)
+## Example Files
+- [Example_Splines.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Splines.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
 
 ![Asset Example Splines](images/curve-spline/asset_example_splines.png)
+
+

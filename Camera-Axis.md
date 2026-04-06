@@ -1,4 +1,4 @@
-Page in progress...
+﻿Page in progress...
 
 This is the camera axis curve when you animate the camera:  
 ![Camera Axis Curve Animated](images/cameras/camera_axis_curve_animated.png)
@@ -17,13 +17,17 @@ This is the camera axis curve after applying the axis curve fix:
 As you can see, the curve now flows continuously from -90 to 630 without any cuts or wrapping issues. This ensures a clean and smooth animation.
  
 
-## Asset Example
-- Download: 
-- [AssetsExample_CameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraShift.blend)
-- [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Cameras.blend)
-- [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CamerasDepthOfField.blend)
-- [AssetsExample_AnimatedCameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_AnimatedCameraShift.blend)
-- [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraRatioTest.blend)
-- [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraAxis.blend)
-- [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CarScene.blend)
+## Example Files
+- [Example_CameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CameraShift.blend)
+- [Example_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Cameras.blend)
+- [Example_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CamerasDepthOfField.blend)
+- [Example_AnimatedCameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_AnimatedCameraShift.blend)
+- [Example_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CameraRatioTest.blend)
+- [Example_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CameraAxis.blend)
+- [Example_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_CarScene.blend)
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+
 ![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)
+
+

@@ -1,4 +1,4 @@
-# Sockets
+﻿# Sockets
 
 It is possible to create sockets (Static/SkeletalMesh) for your Assets directly in Blender.
 
@@ -27,6 +27,9 @@ And paste directly in your skeletal mesh.
 
 For the moment, it is not possible to import the sockets directly with the Skeletal Mesh, so you need to use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
 
-## Asset Example
-- Download: [AssetsExample_Socket_glTF.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Socket_glTF.blend) for glTF exports.
-- Download: [AssetsExample_Socket_fbx.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Socket_fbx.blend) for FBX exports.
+## Example Files
+- [Example_Socket_glTF.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Socket_glTF.blend) for glTF exports.
+- [Example_Socket_fbx.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Socket_fbx.blend) for FBX exports.
+
+You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
+
