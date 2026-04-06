@@ -8,10 +8,10 @@ Export one skeletal mesh for every child meshes of the armature.
 1. In Object -> General -> Modular Skeletal Mesh.
 2. Set "Modular Skeletal Mesh Mode" to Every Mesh  
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/39763c77-0f22-49f0-bfe0-f79f1cd6acc2)
+![image](images/modular-skeletal-mesh/modular_every_mesh_config.png)
 
 Export and here the result:  
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/09e40041-6026-44a7-944b-20b5e9ca3f94)
+![image](images/modular-skeletal-mesh/modular_every_mesh_result.png)
 
 
 
@@ -22,10 +22,10 @@ Export specified mesh parts.
 3. Click on the first [+] button to add a new part.
 4. Click on the second [+] button to add a new object or collection to your part.  
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c6f4d6b5-d332-46d8-a41b-7be54a6afe35)
+![image](images/modular-skeletal-mesh/modular_specified_parts_config.png)
 
 Export and here the result:  
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1829d374-b034-4f28-a249-0adb10bca557)
+![image](images/modular-skeletal-mesh/modular_specified_parts_result.png)
 
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).

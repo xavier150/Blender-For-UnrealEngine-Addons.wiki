@@ -10,24 +10,24 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=0, Y=0, Z=1  
 - **Roll**: 0°  
 
-![Default Blender Root](https://github.com/user-attachments/assets/b55e6e89-0ad3-4d4f-8dca-9218be4e9370)
+![Default Blender Root](images/skeleton-root-bone/default_blender_root.png)
 
 
 ### Result in Unreal Engine
 **Standard FBX**:  
   - Rotation: (Pitch=0.0, Yaw=0.0, Roll=90.0)  
 
-  ![Standard FBX](https://github.com/user-attachments/assets/7fa1cbe0-e99d-4326-a329-b16f61223267)
+  ![Standard FBX](images/skeleton-root-bone/standard_fbx_result.png)
 
 **Custom FBX**:  
   - Rotation: (Pitch=90.0, Yaw=-90.0, Roll=-90.0)  
 
-  ![Custom FBX](https://github.com/user-attachments/assets/48fa2f85-b3fd-41a7-b046-390ddd9622d7)
+  ![Custom FBX](images/skeleton-root-bone/custom_fbx_result.png)
 
 **Standard glTF 2.0 (Recommended)**:
   - Rotation: (Pitch=0.0, Yaw=-00.0, Roll=0.0)  
 
-  ![Custom FBX](https://github.com/user-attachments/assets/286f5856-3d56-4386-8d7e-0b52071590c0)
+  ![Custom FBX](images/skeleton-root-bone/standard_gltf_result.png)
 
 
 
@@ -36,7 +36,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=0, Y=1, Z=0  
 - **Roll**: 0°  
 
-![Standard FBX Root at Zero](https://github.com/user-attachments/assets/4e8aa34b-587e-4a1c-954b-61d0166064ff)
+![Standard FBX Root at Zero](images/skeleton-root-bone/standard_fbx_root_zero.png)
 
 
 ## Get Root at Zero (Custom FBX)
@@ -44,7 +44,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=1, Y=0, Z=0  
 - **Roll**: 90°  
 
-![Custom FBX Root at Zero](https://github.com/user-attachments/assets/0b117c8f-e064-441b-8050-8164176dfc17)
+![Custom FBX Root at Zero](images/skeleton-root-bone/custom_fbx_root_zero.png)
 
 
 ## Get Root at Zero (Standard glTF 2.0 (Recommended))
@@ -59,7 +59,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 By default, Blender's standard FBX I/O API exports the armature object as a root bone.  
 This addon removes the armature root bone by default. You can modify this behavior in the Addon Preferences:
 
-![Addon Preferences](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/1f261c65-b3c1-4227-be99-fab2b5487031)
+![Addon Preferences](images/skeleton-root-bone/addon_preferences_root_bone.png)
 
 You can also specify the desired root bone name and scale.  
 **Warning**: If the root bone is named "Armature," Unreal Engine will remove it.

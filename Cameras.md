@@ -5,11 +5,11 @@ You can use copy/paste or import script for animated cameras.
 ## Import with copy/paste
 You can copy/paste cameras with the buttons: "Copy active camera for Unreal" or "Copy selected camera(s) for Unreal"  
 (Use CTRL+V in Unreal viewport)  
-![ExportAssetDocCopyCamera](https://user-images.githubusercontent.com/7216958/168479189-29c0d147-4893-4653-809f-ff21147a7580.png)
+![Export Asset Doc Copy Camera](images/cameras/export_asset_doc_copy_camera.png)
 
 ## Prepare assets for import script.
 If you want animated cameras, you need to use the import script to create a sequencer.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ImportAssetDocSequencerScriptExample.gif">
+![Import Asset Doc Sequencer Script Example](images/cameras/import_asset_doc_sequencer_script_example.gif)
 
 1. Select the camera you want to export.
 2. Open the Sidebar panel in 3D View (N), enlarge it.
@@ -17,17 +17,17 @@ If you want animated cameras, you need to use the import script to create a sequ
 4. Set the Export Type property to "Export Recursive".
 5. Repeat this step for all the cameras you want to export.
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/4f943858-297f-471a-a5e7-aa64ac466cf4)
+![Unreal Engine Panel General](images/cameras/unreal_engine_panel_general.png)
 
 ## Export
 1. In the export panel click on "Export For Unreal Engine" 
 2. Copy import script with "Copy import script (Assets)"  
-![image](https://user-images.githubusercontent.com/7216958/235933414-a6de54c3-df9a-4528-9020-cee5ccaa0258.png)  
+![Copy Import Script](images/cameras/copy_import_script.png)  
 3. In Unreal Engine paste with Ctrl+V in console and press enter.  
-![image](https://user-images.githubusercontent.com/7216958/235933825-f562351f-b5a2-49a1-a0c6-0f68b3db8985.png)
+![Paste Script Unreal](images/cameras/paste_script_unreal.png)
 
 Tada!
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/d9d42f92-494b-4d11-94cb-5ccdf7bf5aad)
+![Sequencer Imported](images/cameras/sequencer_imported.png)
 
 ### Notes
 - The sequencer will be overridden on each import.  
@@ -36,7 +36,7 @@ I strongly recommend using a separate sequencer for your cameras to manage your 
 - To optimize the export time, there is an option to bake only the frames in the visible cuts. 
 This option is enabled by default but can be disabled in the addon preferences.
 
-![CamerasDocBakeOnlyVisibleCutsOffOn](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/c45c5478-959b-43fd-a826-2f1f3c999a08)
+![Bake Only Visible Cuts](images/cameras/bake_only_visible_cuts.png)
 
 - The Camera cuts are generated with blender Markers https://docs.blender.org/manual/en/dev/animation/markers.html#bind-camera-to-marker
 
@@ -58,4 +58,4 @@ This option is enabled by default but can be disabled in the addon preferences.
 - [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraRatioTest.blend)
 - [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraAxis.blend)
 - [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene.blend)
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene_preview.gif">
+![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)

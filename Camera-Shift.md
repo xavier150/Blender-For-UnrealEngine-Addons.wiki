@@ -1,5 +1,5 @@
 It is possible in Blender, like on some real cameras, to offset the camera using Shift X/Y in camera data to get this effect.  
-![BlenderCameraShift](https://user-images.githubusercontent.com/7216958/235893007-1c5440a1-2163-4639-a3c2-ecf304ea1f3d.gif)
+![Blender Camera Shift](images/cameras/blender_camera_shift.gif)
 It's not a rotation, it's a shift. Example of use: https://youtu.be/b1rUuvH3fs8
 
 This effect is unfortunately not supported in Unreal Engine by default. 
@@ -12,15 +12,15 @@ It is possible to use SensorVerticalOffset and SensorHorizontalOffset to control
 I updated my addon to support it, you need to use at least version 4.4.5.
 
 Result in sequencer.
-![CameraShift_2](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/28f37108-1822-4d92-a9f8-0c0b8f51604f)
+![Camera Shift Sequencer](images/cameras/camera_shift_sequencer.gif)
 
 ## ArchViz Tools (Old method, not recommended)
 The plugin [ArchViz Tools](https://www.unrealengine.com/marketplace/en-US/product/archvis-tools) Include a camera that can be shifted and animated in sequencer.  
 My plugin supports it, you just need to set the camera type as "Archvis".  
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/ef568de5-d944-44be-98d7-06c56690029d)
+![Archviz Camera Type](images/cameras/archviz_camera_type.png)
 Result in sequencer.
-![CameraShift_2](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/28f37108-1822-4d92-a9f8-0c0b8f51604f)
+![Camera Shift Sequencer](images/cameras/camera_shift_sequencer.gif)
 
 ## Post Process trick (Old method, not recommended)
 The post process trick is a bad way because you will lose optimization, quality, and you need to animate the shift yourself.
@@ -29,17 +29,17 @@ The post process trick is a bad way because you will lose optimization, quality,
 - Reset the shift values
 - And move the focal length away so that the previous camera is visible in the new camera  
 
-![CameraUpdate](https://user-images.githubusercontent.com/7216958/235896346-26524260-2a06-4e08-ab4f-20b54078da5a.png)
+![Camera Update Duplicated](images/cameras/camera_update_duplicated.png)
 
 Now all you have to do is reproduce the effect in Unreal Engine with a process material.
 - Create this material  
-![image](https://user-images.githubusercontent.com/7216958/235920297-a084039c-c11a-4b16-ad3e-1e831f0c64a7.png)
+![Post Process Material](images/cameras/post_process_material.png)
 - Create an instance that you apply to your camera post process.  
-![image](https://user-images.githubusercontent.com/7216958/235903659-f323e838-a350-4ac9-b8ee-312c55bdaedf.png)
+![Post Process Instance](images/cameras/post_process_instance.png)
 - And now set the material instance properties to replicate the shift effect.
 
 Here the result:  
-![Render_BlenderToUnrealCameraShift](https://user-images.githubusercontent.com/7216958/235913101-0b0d620e-c7dc-4c3f-8e5e-dcf04fcd74d5.gif)  
+![Render Blender To Unreal Camera Shift](images/cameras/render_blender_to_unreal_camera_shift.gif)  
 Note: Since the post process will literally zoom you will have to render with a higher resolution so as not to lose definition.
 
 ## Post Process math part
@@ -62,7 +62,7 @@ The value I need set in my post process material:
 - Shift_X = -0.1104 = 0.5823*-0.189763
 - Shift_Y = -0.2088 = 0.5823*-0.201715*1.7777  
 
-![image](https://user-images.githubusercontent.com/7216958/235918897-6e7b569c-d04d-420e-9ab0-b7899831dced.png)
+![Post Process Math](images/cameras/post_process_math.png)
 
 
 ## Asset Example
@@ -74,4 +74,4 @@ The value I need set in my post process material:
 - [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraRatioTest.blend)
 - [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraAxis.blend)
 - [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene.blend)
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene_preview.gif">
+![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)

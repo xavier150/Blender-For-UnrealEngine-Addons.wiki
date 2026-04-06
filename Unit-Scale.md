@@ -13,12 +13,12 @@ This approach avoids Rig rescale at the export and Skeleton rescale at the impor
 You can change the scene Unit Scale in:  
 Properties -> Scene -> Units -> Unit Scale
 
-![image](https://github.com/user-attachments/assets/1e3bee23-9e29-466e-825c-6fac761e9c90)
+![image](images/unit-scale/scene_unit_scale_settings.png)
 
 You can disable addon rescale in:  
 Blender Preferences -> Add-ons -> Unreal Engine Assets Exporter -> SKELETON & ROOT BONE -> Rescale Export Rig
 
-![image](https://github.com/user-attachments/assets/da35ee27-ac82-4cbb-89ee-97dc9fa163aa)
+![image](images/unit-scale/addon_preferences_rescale_rig.png)
 
 
 ## Notes

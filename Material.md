@@ -6,7 +6,7 @@ And Blender material nodes don't seem to transfer texture into the FBX when expo
 I recommend to create your material in Unreal Engine and use Material Search Location to automatically link the materials to your mesh.
 Material Search Location will link the materials that have the same name.
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/e1055f80-f642-45a8-a977-fac19b13903b)
+![image](images/material/material_search_location.png)
 
 I'm looking to use [glTF](https://www.khronos.org/gltf/) in future instead of FBX
 

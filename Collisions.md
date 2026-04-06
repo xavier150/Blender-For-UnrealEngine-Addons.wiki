@@ -6,7 +6,7 @@ It is possible to create collisions (StaticMesh) for your Assets directly in Ble
 1. Select the mesh you want to add a collision to.
 2. Go in Unreal Engine Panel > Object > Collisions.
 3. Click "Create [Type] Collision from selection". (This will add created a child object that will be recognized as a collider by Unreal Engine.)
-<img width="844" height="518" alt="image" src="https://github.com/user-attachments/assets/e6631bb7-07cf-4d2e-a22a-de5fe1768350" />
+![Create Collision Interface](images/collisions/create_collision_interface.png)
 
 You can also directly convert an existing object to a collider.
 1. Create a new mesh, it will be your collider shape. 
@@ -15,15 +15,15 @@ You can also directly convert an existing object to a collider.
 3. Go in Unreal Engine Panel > Object > Collisions.
 4. Click "Convert to [Type]" (This will convert the selected object to collision except the last selected that the collision owner).
 	- If you want to create a capsule, use 2 spheres in the same object.  
-          <img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollisionCapsule.gif">
+          ![Export Asset Doc Collision Capsule](images/collisions/export_asset_doc_collision_capsule.gif)
 	- If a "Not exported" child contains a collider, the collider will not be exported as the child.
 	- If you change the name of the object that contains the collider, you will need to click on the Check potential errors button to update hierarchy name of all the colliders.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollision.jpg">
+![Export Asset Doc Collision](images/collisions/export_asset_doc_collision.jpg)
 
 ### Collision Settings
 In the collisions settings you can chose if you want keep the original geometry and if you want use world space for specific colliders like the Box.
-<img width="945" height="319" alt="image" src="https://github.com/user-attachments/assets/b8f88ac5-eb04-4b36-9331-585deae0ca75" />
-<img width="909" height="428" alt="image" src="https://github.com/user-attachments/assets/5b4667e3-4486-4e85-9894-aa57e1503583" />
+![Collision Settings 1](images/collisions/collision_settings_1.png)
+![Collision Settings 2](images/collisions/collision_settings_2.png)
 
 Here en example video: https://youtu.be/pfeWQfl3ACs
 
@@ -33,14 +33,14 @@ For this the addon use two algorithms:
 - Principal Component Analysis (PCA) oriented bounding box  
 	very fast and in the most of cases this algorithm give very good results.  
 	But you need to align your mesh with local axis or world axis when use world space or you will have this kind of result:  
-	<img width="561" height="239" alt="image" src="https://github.com/user-attachments/assets/06c83974-48db-4c4b-8360-0ac279de015c" />
+	![PCA Bounding Box](images/collisions/pca_bounding_box.png)
 
 - Minimum Volume Bounding Box (MVBB) computation  
 	This algorithm always give the perfect bounding box but it is exponential slower with the number of faces...
 	- 6 faces: <0MS
 	- 56 faces: ~0.1MS
 	- 4000 faces: 92 seconds...  
-	<img width="496" height="212" alt="image" src="https://github.com/user-attachments/assets/d9a986a9-9b6c-4dd2-94d6-6891a8a09c79" />
+	![MVBB Computation](images/collisions/mvbb_computation.png)
 
 
 # Collision Complexity
@@ -51,7 +51,7 @@ In Unreal Engine, you have access to simple and complex collision shapes. Simple
 ### Usage
 
 In the Static Mesh Collision panel, you can find the settings for Collision Complexity in the Collision category.
-![image](https://user-images.githubusercontent.com/7216958/189809972-a3110e32-e77c-4c05-a725-79af2181f4ed.png)
+![Static Mesh Collision Panel](images/collisions/static_mesh_collision_panel.png)
 
 
 Setting | Description

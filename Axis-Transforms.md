@@ -3,13 +3,13 @@ Depending on your use, it is possible to change the transformation axis for expo
 - Check "Override Export Preset"
 - Uncheck "Use Space Transform"
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/e0ec4796-8957-4773-8ff4-4cb23c83fea6)
+![Override Export Preset](images/axis-transforms/override_export_preset.png)
 
 ### Result in Blender
-![Result In Blender](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/09e4dfa2-b42f-4e90-9b0a-f76717805cfc)
+![Result In Blender](images/axis-transforms/result_in_blender.png)
 
 ### Result in Unreal Engine
-![Result In Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/8d34d609-1c91-4093-bd25-4d4b5e450d87)
+![Result In Unreal Engine](images/axis-transforms/result_in_unreal_engine.png)
 
 
 ### Notes

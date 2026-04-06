@@ -53,12 +53,12 @@ You can then enter 'MyCustomGroup' as the **LOD Group** in Blender.
 
 - Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend)  
 <a href="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend">
-  <img src="https://github.com/user-attachments/assets/57d504df-fabb-4365-ab83-0f560d47b0a6" width="50%">
+  <img src="images/level-of-details/lod_example_preview.jpg" width="50%">
 
 </a>
 
 - Download: [AssetsExample_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LodGroup.blend)  
 <a href="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LodGroup.blend">
-  <img src="https://github.com/user-attachments/assets/4286df48-e309-40e3-87b6-9b57fdfcfd14" width="50%">
+  <img src="images/level-of-details/lod_group_example_preview.jpg" width="50%">
 </a>
 

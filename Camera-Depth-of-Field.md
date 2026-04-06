@@ -3,7 +3,7 @@ For export to Unreal Engine, it is recommended to set scene Unit Scale at 0.01 a
 In the case of cameras, it will also be necessary to scale the Depth of Field variables such as Focal Length and F-Stop.  
 In addon preferences, you can choose to rescale DOF vars at the export with unit scale.  
 
-![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b1bd5b4c-33cf-4e3c-a671-d0e2f1b76481)
+![Rescale DOF Vars](images/cameras/rescale_dof_vars.png)
 
 (I recommend you to keep on True)
 
@@ -14,7 +14,7 @@ Here the results, first in Unreal Engine:
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![0000](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/88b57bd2-9bc1-4498-ac2f-de912ad1a946)
+![DOF 0000 Unreal Engine](images/cameras/dof_0000_unreal_engine.png)
 
 DOF in blender before export. Good but do not use unit scale at 0.01
 ```
@@ -30,7 +30,7 @@ Scale F-Stop and Focus Distance with Unit Scale: On
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![0001](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/52f1777b-b7cd-49c4-a879-7dc208121351)
+![DOF 0001 Unit Scale 0.01](images/cameras/dof_0001_unit_scale_0_01.png)
 
 Unit scale at 0.01 and bigger values but keep the same result in Blender and Unreal Engine. <-- RECOMMENDED
 ```
@@ -46,7 +46,7 @@ Scale F-Stop and Focus Distance with Unit Scale: ON
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![0002](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/6eeceacd-c281-4bad-80f7-e000ade322d3)
+![DOF 0002 Recommended](images/cameras/dof_0002_recommended.png)
 
 Unit scale at 0.01 and keep default values but wrong result in Blender before import.
 ```
@@ -62,7 +62,7 @@ Scale F-Stop and Focus Distance with Unit Scale: OFF
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![0003](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/20b02ff2-7e8c-4f23-97fa-e864cea64234)
+![DOF 0003 Unit Scale Off](images/cameras/dof_0003_unit_scale_off.png)
 
 
 ## Asset Example
@@ -74,4 +74,4 @@ Aperture: 0.2
 - [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraRatioTest.blend)
 - [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraAxis.blend)
 - [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene.blend)
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene_preview.gif">
+![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)

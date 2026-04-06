@@ -13,17 +13,17 @@ It is possible to create sockets (Static/SkeletalMesh) for your Assets directly 
 
 	- If a "Not exported" child contains a socket, the socket will not be exported as the child.
 	- If you change the name of the object that contains a socket you will need to click on the Check potential errors button to update hierarchy name of all the colliders and sockets.
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocCollision.jpg">
+<img src="images/sockets/export_asset_doc_collision.jpg">
 
 The addon will export the socket with +90 degrees on X. You have an option for this in addon preferences
 
-<img src="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/release/docs/ExportAssetDocSocket90degrees.jpg">
+<img src="images/sockets/export_asset_doc_socket_90_degrees.jpg">
 
 Blender does not allow you to have multiple objects having the same name. If you need multiple objects with the same socket names, you can set a custom name used at export in Collisions and Sockets panel.
 
 For Skeletal Mesh sockets you can use the generate copy / paste in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
 And paste directly in your skeletal mesh.
-![ExportAssetDocCopySkeletalMeshSocket](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/e1da2f46-c2af-4246-a8bd-cc06d418dcf6)
+![ExportAssetDocCopySkeletalMeshSocket](images/sockets/copy_skeletal_mesh_socket.png)
 
 For the moment, it is not possible to import the sockets directly with the Skeletal Mesh, so you need to use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
 

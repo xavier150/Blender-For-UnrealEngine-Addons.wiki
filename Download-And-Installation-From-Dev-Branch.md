@@ -4,7 +4,7 @@ If you want to test the work in progress, you can try the development branch.
 ## Get the dev addon files.
 1. Go to the [Github page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons) and switch the branch to "Dev".
 
-   ![image](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/assets/7216958/b582bf78-e91a-42c9-9cce-6c0483cf36d3)
+   ![Switch Branch Dev](images/installation/switch_branch_dev.png)
 
 2. Download the source files as a ZIP file.
 3. Extract the content.
@@ -53,5 +53,5 @@ install_addon(addon_source_path)
 ```
 7. Update the variable 'dir' with the correct location and run the script to install.
 
-   ![image](https://github.com/user-attachments/assets/ae7903ef-8154-414b-80e2-5c60334361f0)
+   ![Run Script Blender](images/installation/run_script_blender.png)
 
