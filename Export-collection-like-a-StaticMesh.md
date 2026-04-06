@@ -16,5 +16,5 @@ A file with a city scene to test collections.
 
 ![Assets Example Collections Preview](images/examples/assets_example_collections_preview.jpg)
 
-- Download: [AssetsExample_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collections.blend)
+- Download: [AssetsExample_Collections.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Collections.blend)
 

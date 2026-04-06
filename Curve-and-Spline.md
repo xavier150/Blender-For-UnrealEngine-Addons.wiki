@@ -25,6 +25,6 @@ Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engi
 
 ## Asset Example
 - Download: 
-- [AssetsExample_Splines.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Splines.blend)
+- [AssetsExample_Splines.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Splines.blend)
 
 ![Asset Example Splines](images/curve-spline/asset_example_splines.png)

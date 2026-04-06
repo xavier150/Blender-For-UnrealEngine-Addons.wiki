@@ -67,11 +67,11 @@ The value I need set in my post process material:
 
 ## Asset Example
 - Download: 
-- [AssetsExample_CameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraShift.blend)
-- [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Cameras.blend)
-- [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CamerasDepthOfField.blend)
-- [AssetsExample_AnimatedCameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_AnimatedCameraShift.blend)
-- [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraRatioTest.blend)
-- [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CameraAxis.blend)
-- [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CarScene.blend)
+- [AssetsExample_CameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraShift.blend)
+- [AssetsExample_Cameras.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Cameras.blend)
+- [AssetsExample_CamerasDepthOfField.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CamerasDepthOfField.blend)
+- [AssetsExample_AnimatedCameraShift.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_AnimatedCameraShift.blend)
+- [AssetsExample_CameraRatioTest.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraRatioTest.blend)
+- [AssetsExample_CameraAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CameraAxis.blend)
+- [AssetsExample_CarScene.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CarScene.blend)
 ![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)

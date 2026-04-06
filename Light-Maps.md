@@ -17,4 +17,4 @@ This value will then be used to calculate the lightmap taking into account the s
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Example
-- Download: [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LightMap.blend)
+- Download: [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LightMap.blend)

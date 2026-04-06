@@ -40,7 +40,7 @@ To avoid visibility issues, you can create a Physics Asset.
 ![New Physics Asset](images/alembic/new_physics_asset.png)
 
 ## Asset Example
-- Download: [AssetsExample_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Alembic.blend)
+- Download: [AssetsExample_Alembic.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Alembic.blend)
 
 ![Alembic Export For Unreal Engine](images/alembic/alembic_export_for_unreal_engine.gif)
 

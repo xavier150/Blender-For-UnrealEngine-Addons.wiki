@@ -9,4 +9,4 @@ Since 0.4.3 version you can switch color space for sRGB or Linear for Blender 3.
 
 
 ## Asset Example
-- Download: [AssetsExample_VertexColor.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_VertexColor.blend)
+- Download: [AssetsExample_VertexColor.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_VertexColor.blend)

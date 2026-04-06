@@ -31,4 +31,4 @@ Export and here the result:
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Example
-- Download: [AssetsExample_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_ModularExport.blend)
+- Download: [AssetsExample_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_ModularExport.blend)

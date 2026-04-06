@@ -17,4 +17,4 @@ Depending on your use, it is possible to change the transformation axis for expo
 
 ## Asset Example
 - Download: 
-- [AssetsExample_ExportAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_ExportAxis.blend)
+- [AssetsExample_ExportAxis.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_ExportAxis.blend)

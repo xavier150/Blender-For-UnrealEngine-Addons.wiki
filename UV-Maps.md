@@ -35,5 +35,5 @@ Result
 
 ## Asset Example
 Download: 
-- [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LightMap.blend)
-- [AssetsExample_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_UVForLightMapGenerate.blend)
+- [AssetsExample_LightMap.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LightMap.blend)
+- [AssetsExample_UVForLightMapGenerate.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_UVForLightMapGenerate.blend)

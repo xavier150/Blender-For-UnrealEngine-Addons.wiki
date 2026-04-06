@@ -73,4 +73,4 @@ For example, in the image below the chair on the left has simple collision, and 
 
 
 ## Asset Example
-- Download: [AssetsExample_Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Collisions)
+- Download: [AssetsExample_Collisions](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Collisions)

@@ -23,7 +23,7 @@ You can drive float properties that should be exported with non float properties
 
 
 ## Asset Example
-- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_CustomCurves.blend)
+- Download: [AssetsExample_CustomCurves.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_CustomCurves.blend)
 
 ![Asset Example Preview](images/custom-properties/asset_example_preview.png)
 Blender test file curves:

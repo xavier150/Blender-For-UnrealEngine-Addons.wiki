@@ -12,8 +12,8 @@ If you want to reduce the export and import time you can use a dummy mesh like a
 
 ## Asset Example
 
-- Download: [AssetsExample_MorphTargets.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_MorphTargets.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_MorphTargets.blend">
+- Download: [AssetsExample_MorphTargets.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_MorphTargets.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_MorphTargets.blend">
   <img src="images/morph-targets/morph_targets_example_preview.jpg" width="50%">
 
 </a>

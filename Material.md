@@ -15,4 +15,4 @@ I'm looking to use [glTF](https://www.khronos.org/gltf/) in future instead of FB
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).
 
 ## Asset Example
-- Download: [AssetsExample_Material.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Material.blend)
+- Download: [AssetsExample_Material.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Material.blend)

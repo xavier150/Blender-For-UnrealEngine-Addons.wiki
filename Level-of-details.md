@@ -51,14 +51,14 @@ You can then enter 'MyCustomGroup' as the **LOD Group** in Blender.
 
 ## Asset Example
 
-- Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_Lod.blend">
+- Download: [AssetsExample_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Lod.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_Lod.blend">
   <img src="images/level-of-details/lod_example_preview.jpg" width="50%">
 
 </a>
 
-- Download: [AssetsExample_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LodGroup.blend)  
-<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Addons/raw/release/docs/Examples/AssetsExample_LodGroup.blend">
+- Download: [AssetsExample_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LodGroup.blend)  
+<a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/AssetsExample_LodGroup.blend">
   <img src="images/level-of-details/lod_group_example_preview.jpg" width="50%">
 </a>
 
