@@ -1,4 +1,4 @@
-Blender For Unreal Engine includes an error checker to prevent all potential problems.
+﻿Blender For Unreal Engine includes an error checker to prevent all potential problems.
 You have an explanation of the problem and how to solve it. In addition to the possibility in certain cases of correcting the problem automatically.
 
 ![Export Asset Doc Potential Errors 2](images/error-prevention/export_asset_doc_potential_errors_2.jpg)

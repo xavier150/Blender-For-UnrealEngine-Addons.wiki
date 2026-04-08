@@ -1,4 +1,4 @@
-Thanks so much [SAM-tak](https://github.com/SAM-tak) for their work -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175
+﻿Thanks so much [SAM-tak](https://github.com/SAM-tak) for their work -> https://github.com/xavier150/Blender-For-UnrealEngine-Addons/pull/175
 
 This addon includes a modified version of the Blender standard fbx I/O api, instead of using the original one.
 

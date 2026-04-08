@@ -1,4 +1,4 @@
-I work on this addon often, and add a lot of functionality.  
+﻿I work on this addon often, and add a lot of functionality.  
 If you want to test the work in progress, you can try the development branch.
 
 ## Get the dev addon files.

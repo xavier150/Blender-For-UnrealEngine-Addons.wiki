@@ -1,4 +1,4 @@
-# Nomenclature 
+﻿# Nomenclature 
 The nomenclature is by default defined in correlation with the Unreal Engine Pipeline.  
 It is made to be as flexible as possible for all projects. 
 You can modify the nomenclature as you want to use another pipeline. Unity, Unigine, VR Chat?

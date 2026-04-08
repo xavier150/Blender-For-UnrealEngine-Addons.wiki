@@ -1,4 +1,4 @@
-# Root Bone at Zero
+﻿# Root Bone at Zero
 Depending on your use case, you may need to set the root bone's location and rotation to zero in Unreal Engine.  
 Below are some presets to help you position the root bone correctly in Blender:
 

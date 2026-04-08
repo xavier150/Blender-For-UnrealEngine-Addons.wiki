@@ -1,4 +1,4 @@
-For Static Meshes, my addon uses by default the object origin point as center.  
+﻿For Static Meshes, my addon uses by default the object origin point as center.  
 So the position of the object in the Blender scene does not matter.  
 You can change this in 'Advanced Object Properties' Panel. 
 

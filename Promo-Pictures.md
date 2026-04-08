@@ -1,4 +1,4 @@
-here the promo pictures used for the store pages or advertisement.
+﻿here the promo pictures used for the store pages or advertisement.
 # Marketplace Seller Portal
 
 Page:

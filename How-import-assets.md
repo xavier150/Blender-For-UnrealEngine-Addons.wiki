@@ -1,4 +1,4 @@
-# Import assets in Unreal engine with python
+﻿# Import assets in Unreal engine with python
 1. In Blender open the panel Import Script and enter the location where you want to import the assets.
 2. Check potential errors and process the export.
 3. Open the panel Clipboard Copy and click on appropriate button to easily copy the command for import asset.  

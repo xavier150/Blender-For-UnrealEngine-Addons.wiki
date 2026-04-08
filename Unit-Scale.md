@@ -1,4 +1,4 @@
-## From Blender to Unreal
+﻿## From Blender to Unreal
 
 Unreal Engine uses a unit scale of **0.01**, while Blender's default unit scale is **1.0**.  
 This discrepancy can cause issues in Unreal Engine, particularly with Physical Assets, because the engine does not rescale all data correctly.

@@ -1,4 +1,4 @@
-### All version since 2.8
+﻿### All version since 2.8
 
 | Version | Release Log | Compatibility |
 |---------|-------------|---------------|

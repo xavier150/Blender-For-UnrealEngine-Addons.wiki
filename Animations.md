@@ -1,4 +1,4 @@
-# Animations
+﻿# Animations
 It is of course possible to export animations with your skeletal mesh. You can use the Action Editor in the Dope Sheet window to have multiple animations in one scene or use the NonLinearAnimation.
 
 For the Action:

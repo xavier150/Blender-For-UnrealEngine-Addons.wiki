@@ -1,4 +1,4 @@
-## Support
+﻿## Support
 You like my work and you want to support me?  
 This addon is open source and is maintained by your donations and support. <3
 

@@ -1,4 +1,4 @@
-# Addon Preferences
+﻿# Addon Preferences
 Don't forget to look in Addon Preferences.  
 
 ![Addon Preferences](images/addon_preferences.png)

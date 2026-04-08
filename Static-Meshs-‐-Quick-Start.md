@@ -1,4 +1,4 @@
-We will see how to prepare and export the assets.
+﻿We will see how to prepare and export the assets.
 
 ## Prepare assets
 
