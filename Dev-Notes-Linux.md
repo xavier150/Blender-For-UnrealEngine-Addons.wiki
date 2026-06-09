@@ -8,10 +8,9 @@ source ~/venvs/blender_for_unrealengine/bin/activate
 
 ### Install fake bpy module (Blender API)
 ``` bash
-cd ~/venvs/blender_for_unrealengine/bin
-python -m pip install --upgrade pip
-python -m pip install fake-bpy-module-latest
-python -m pip install --upgrade fake-bpy-module-latest
+pip install --upgrade pip
+pip install fake-bpy-module-latest
+pip install --upgrade fake-bpy-module-latest
 ```
 
 ### Install Unreal Engine Python API
