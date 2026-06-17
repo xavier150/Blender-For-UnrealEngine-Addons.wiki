@@ -6,6 +6,7 @@
 2. Open the Sidebar panel in 3D View (N), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".  
+
 ![image](images/static-mesh-quick-start/export_type_export_recursive.png)
 
 
@@ -30,8 +31,8 @@ Tada!
 ![image](images/static-mesh-quick-start/static_mesh_imported.png)
 
 
-Please note that the addon does not manage materials.
-
 ## Other
+[Example_ModularExport.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_ModularExport.blend) contains several static meshes.
+
 
 Read the wiki for more info. [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)

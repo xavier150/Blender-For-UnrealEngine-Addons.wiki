@@ -6,6 +6,7 @@
 2. Open the Sidebar panel in 3D View (N), enlarge it.
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".  
+
 ![image](images/skeletal-mesh-quick-start/export_type_export_recursive.png)  
 Note: on the child meshes you can use one armature modifier or armature constraints.  
 
@@ -29,8 +30,7 @@ Tada!
 ![image](images/skeletal-mesh-quick-start/skeletal_mesh_imported.png)
 
 
-Please note that the addon does not manage materials.
-
 ## Other
+[Example_SimpleArmatureWithActions.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_SimpleArmatureWithActions.blend) contains a simple armature with several actions.
 
 Read the wiki for more info. [Home](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki)
