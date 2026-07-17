@@ -56,5 +56,6 @@
 - [Examples files](Examples-files)
 
 ### Community
+- [FAQ](FAQ)
 - [Community Spotlight](Community-Spotlight)
 - [Support](Support) <3
