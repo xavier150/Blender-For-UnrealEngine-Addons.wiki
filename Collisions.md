@@ -5,7 +5,7 @@ Create an Empty object and follow the steps in Unreal Engine Panel > Tools > Col
 
 ![Collision Interface with Steps](images/collisions/collision_interface_with_steps.png)
 
-- You can create collision: (This will add created a child object that will be recognized as a collider by Unreal Engine.)
+- You can create collision: (This will add a child object that will be recognized as a collider by Unreal Engine.)
 
 ![Create Collision Interface](images/collisions/create_collision_interface.png)
 
@@ -30,16 +30,16 @@ In the collisions settings you can chose if you want keep the original geometry 
 Here en example video: https://youtu.be/pfeWQfl3ACs
 
 ### Note about the box algorithms
-To be detected as collider in Unreal Engine the box must be perfect box. So when you create a box collider or convert a mesh as box the addon will create a minimal bounding box.
+To be detected as a collider in Unreal Engine, the box must be a perfect box. So when you create a box collider or convert a mesh as box the addon will create a minimal bounding box.
 For this the addon use two algorithms:
 - Principal Component Analysis (PCA) oriented bounding box  
-	very fast and in the most of cases this algorithm give very good results.  
-	But you need to align your mesh with local axis or world axis when use world space or you will have this kind of result:  
+	Very fast and in most cases this algorithm gives very good results.  
+	But you need to align your mesh with local axis or world axis when using world space or you will have this kind of result:  
 
 	![PCA Bounding Box](images/collisions/pca_bounding_box.png)
 
 - Minimum Volume Bounding Box (MVBB) computation  
-	This algorithm always give the perfect bounding box but it is exponential slower with the number of faces...
+	This algorithm always gives the perfect bounding box but it is exponentially slower with the number of faces...
 	- 6 faces: <0MS
 	- 56 faces: ~0.1MS
 	- 4000 faces: 92 seconds...  

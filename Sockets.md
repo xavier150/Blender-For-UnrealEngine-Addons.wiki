@@ -20,13 +20,13 @@ Depending your workflow you can disable that option in the addon preferences.
 
 ### Sockets Settings
 
-Blender does not allow to have multiple objects having the same name. If you need multiple objects with the same socket names, you can set a custom name used at export in Collisions and Sockets panel.  
-For Skeletal Mesh sockets you can use the generate copy / paste in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
+Blender does not allow multiple objects to have the same name. If you need multiple objects with the same socket names, you can set a custom name used at export in the Collisions and Sockets panel.  
+For Skeletal Mesh sockets you can use the copy/paste generation in "Tool" -> "Collision and Socket" -> "Copy Skeletal Mesh socket for Unreal" 
 And paste directly in your skeletal mesh.
 
 ![ExportAssetDocCopySkeletalMeshSocket](images/sockets/copy_skeletal_mesh_socket.png)
 
-For the moment, it is not possible to import the sockets directly with the Skeletal Mesh, so you need to use the copy / paste. This is due to the python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
+For now, it is not possible to import the sockets directly with the Skeletal Mesh, so you need to use the copy/paste method. This is due to the Python implementation of Unreal Engine which no longer supports adding sockets for skeletal mesh.
 
 ## Example Files
 - [Example_Socket_glTF.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Socket_glTF.blend) for glTF exports.
