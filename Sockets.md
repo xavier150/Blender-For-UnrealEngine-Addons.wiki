@@ -5,6 +5,8 @@ Create an Empty object and follow the steps in Unreal Engine Panel > Tools > Soc
 
 ![Socket Interface with Steps](images/sockets/socket_interface_with_steps.png)
 
+![Skeletal Mesh Socket Process](images/sockets/skeletal_mesh_socket_process.gif)
+
 - About StaticMeshes: [Socket doc](https://docs.unrealengine.com/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#sockets).
 - If a "Not exported" child contains a socket, the socket will not be exported as the child.
 - If you change the name of the object that contains a socket you will need to click on the Check potential errors button to update hierarchy name of all the colliders and sockets.
