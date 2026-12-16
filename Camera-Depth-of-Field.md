@@ -3,7 +3,7 @@ For export to Unreal Engine, it is recommended to set scene Unit Scale at 0.01 a
 In the case of cameras, it will also be necessary to scale the Depth of Field variables such as Focal Length and F-Stop.  
 In addon preferences, you can choose to rescale DOF vars at the export with unit scale.  
 
-![Rescale DOF Vars](images/cameras/rescale_dof_vars.png)
+![Rescale DOF Vars](images/cameras/rescale_dof_vars.webp)
 
 (I recommend you to keep on True)
 
@@ -14,7 +14,7 @@ Here the results, first in Unreal Engine:
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![DOF 0000 Unreal Engine](images/cameras/dof_0000_unreal_engine.png)
+![DOF 0000 Unreal Engine](images/cameras/dof_0000_unreal_engine.webp)
 
 DOF in blender before export. Good but do not use unit scale at 0.01
 ```
@@ -30,7 +30,7 @@ Scale F-Stop and Focus Distance with Unit Scale: On
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![DOF 0001 Unit Scale 0.01](images/cameras/dof_0001_unit_scale_0_01.png)
+![DOF 0001 Unit Scale 0.01](images/cameras/dof_0001_unit_scale_0_01.webp)
 
 Unit scale at 0.01 and bigger values but keep the same result in Blender and Unreal Engine. <-- RECOMMENDED
 ```
@@ -46,7 +46,7 @@ Scale F-Stop and Focus Distance with Unit Scale: ON
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![DOF 0002 Recommended](images/cameras/dof_0002_recommended.png)
+![DOF 0002 Recommended](images/cameras/dof_0002_recommended.webp)
 
 Unit scale at 0.01 and keep default values but wrong result in Blender before import.
 ```
@@ -62,7 +62,7 @@ Scale F-Stop and Focus Distance with Unit Scale: OFF
 Focus Distance: 1600 (1600cm)
 Aperture: 0.2
 ```
-![DOF 0003 Unit Scale Off](images/cameras/dof_0003_unit_scale_off.png)
+![DOF 0003 Unit Scale Off](images/cameras/dof_0003_unit_scale_off.webp)
 
 
 ## Example Files
@@ -77,4 +77,4 @@ Aperture: 0.2
 
 You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
 
-![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.gif)
+![Assets Example Car Scene Preview](images/cameras/assets_example_car_scene_preview.webp)

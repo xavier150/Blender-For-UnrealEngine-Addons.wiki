@@ -7,7 +7,7 @@
 3. Open Unreal Engine Panel > Object > General.
 4. Set the Export Type property to "Export Recursive".  
 
-![image](images/skeletal-mesh-quick-start/export_type_export_recursive.png)  
+![image](images/skeletal-mesh-quick-start/export_type_export_recursive.webp)
 Note: on the child meshes you can use one armature modifier or armature constraints.  
 
 5. Now repeat the task for all the objects you want to export.  
@@ -21,13 +21,13 @@ So **Alt** and **left-click** on the "Export Type" then click "Export Recursive"
 ## Export
 1. In the export panel click on "Export For Unreal Engine" 
 2. Copy import script with "Copy import script (Assets)"  
-![image](images/skeletal-mesh-quick-start/copy_import_script_assets.png)  
+![image](images/skeletal-mesh-quick-start/copy_import_script_assets.webp)
 
 3. In Unreal Engine paste with Ctrl+V in console and press enter.  
-![image](images/skeletal-mesh-quick-start/ue_paste_import_script.png)
+![image](images/skeletal-mesh-quick-start/ue_paste_import_script.webp)
   
 Tada!  
-![image](images/skeletal-mesh-quick-start/skeletal_mesh_imported.png)
+![image](images/skeletal-mesh-quick-start/skeletal_mesh_imported.webp)
 
 
 ## Other

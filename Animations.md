@@ -6,12 +6,12 @@ For the Action:
 2. Inside the Dope Sheet window, select Action Editor mode and create your animations on actions.  
 	(Don't forget to use fake user to not lose your animation!)
 
-	![Export Actions With Fake User](images/animations/export_actions_with_fake_user.png)
+	![Export Actions With Fake User](images/animations/export_actions_with_fake_user.webp)
 
 3. In the Animation panel Properties you can set the animations property of your skeletal mesh.  
 	Like Animation time, Quality, Setup the animations to export, etc.
 
-	![Export Animation Properties](images/animations/export_animation_properties.png)
+	![Export Animation Properties](images/animations/export_animation_properties.webp)
 
 
 
@@ -20,10 +20,10 @@ Note: if your animation is not a cycle, set 'Offset at start frame' to 0.
 
 
 With an offset of 0 in Unreal I have this:  
-![Export Asset Doc Action Offset Cycle 0](images/animations/export_asset_doc_action_offset_cycle_0.gif)
+![Export Asset Doc Action Offset Cycle 0](images/animations/export_asset_doc_action_offset_cycle_0.webp)
 
 With an offset of 1 in Unreal I have this:  
-![Export Asset Doc Action Offset Cycle 1](images/animations/export_asset_doc_action_offset_cycle_1.gif)
+![Export Asset Doc Action Offset Cycle 1](images/animations/export_asset_doc_action_offset_cycle_1.webp)
 
 
 For the NLA:

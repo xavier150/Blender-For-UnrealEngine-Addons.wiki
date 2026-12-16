@@ -53,13 +53,13 @@ You can then enter 'MyCustomGroup' as the **LOD Group** in Blender.
 
 - [Example_Lod.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Lod.blend)  
 <a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_Lod.blend">
-  <img src="images/level-of-details/lod_example_preview.jpg" width="50%">
+  <img src="images/level-of-details/lod_example_preview.webp" width="50%">
 
 </a>
 
 - [Example_LodGroup.blend](https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LodGroup.blend)  
 <a href="https://github.com/xavier150/Blender-For-UnrealEngine-Examples/raw/main/blender_files/Example_LodGroup.blend">
-  <img src="images/level-of-details/lod_group_example_preview.jpg" width="50%">
+  <img src="images/level-of-details/lod_group_example_preview.webp" width="50%">
 </a>
 
 You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)

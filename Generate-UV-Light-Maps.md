@@ -1,6 +1,6 @@
 ﻿Unreal Engine can auto generate Light Maps UVs using the first UV map of you mesh.  
 
-![Auto Generate Light Maps](images/generate-uv-light-maps/auto_generate_light_maps.png)
+![Auto Generate Light Maps](images/generate-uv-light-maps/auto_generate_light_maps.webp)
 
 If your mesh don't have UV map you need create one.  
 You can create the UV map at hand or use "Smart UV Project" tools for generate it. "Lightmap Pack" is not recommended.
@@ -11,23 +11,23 @@ Here three UV Maps for light map use, from left to right: hand made, Smart UV Pr
 
 Hand UV Map|Smart UV Poject|Lightmap Pack
 :-------------------------:|:-------------------------:|:-------------------------:
-![Hand UV Map](images/generate-uv-light-maps/hand_uv_map.png) | ![Smart UV Project](images/generate-uv-light-maps/smart_uv_project.png) | ![Lightmap Pack](images/generate-uv-light-maps/lightmap_pack.png)
+![Hand UV Map](images/generate-uv-light-maps/hand_uv_map.webp) | ![Smart UV Project](images/generate-uv-light-maps/smart_uv_project.webp) | ![Lightmap Pack](images/generate-uv-light-maps/lightmap_pack.webp)
 
 
 Generated light map uv by Unreal Engine with min res at 128:
 Hand UV Map|Smart UV Poject|Lightmap Pack
 :-------------------------:|:-------------------------:|:-------------------------:
-![Generated Hand UV Map](images/generate-uv-light-maps/generated_hand_uv_map.png) | ![Generated Smart UV Project](images/generate-uv-light-maps/generated_smart_uv_project.png) | ![Generated Lightmap Pack](images/generate-uv-light-maps/generated_lightmap_pack.png)
+![Generated Hand UV Map](images/generate-uv-light-maps/generated_hand_uv_map.webp) | ![Generated Smart UV Project](images/generate-uv-light-maps/generated_smart_uv_project.webp) | ![Generated Lightmap Pack](images/generate-uv-light-maps/generated_lightmap_pack.webp)
 
 Result with CPU Lightmass, static lights and 128px res:
 Hand UV Map|Smart UV Poject|Lightmap Pack
 :-------------------------:|:-------------------------:|:-------------------------:
-![Result Hand 128](images/generate-uv-light-maps/result_hand_128.png) | ![Result Smart 128](images/generate-uv-light-maps/result_smart_128.png) | ![Result Lightmap 128](images/generate-uv-light-maps/result_lightmap_128.png)
+![Result Hand 128](images/generate-uv-light-maps/result_hand_128.webp) | ![Result Smart 128](images/generate-uv-light-maps/result_smart_128.webp) | ![Result Lightmap 128](images/generate-uv-light-maps/result_lightmap_128.webp)
 
 Result with CPU Lightmass, static lights and 512px res:
 Hand UV Map|Smart UV Poject|Lightmap Pack
 :-------------------------:|:-------------------------:|:-------------------------:
-![Result Hand 512](images/generate-uv-light-maps/result_hand_512.png) | ![Result Smart 512](images/generate-uv-light-maps/result_smart_512.png) | ![Result Lightmap 512](images/generate-uv-light-maps/result_lightmap_512.png)
+![Result Hand 512](images/generate-uv-light-maps/result_hand_512.webp) | ![Result Smart 512](images/generate-uv-light-maps/result_smart_512.webp) | ![Result Lightmap 512](images/generate-uv-light-maps/result_lightmap_512.webp)
 
 
 ## Notes

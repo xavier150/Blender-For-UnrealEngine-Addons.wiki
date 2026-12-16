@@ -10,24 +10,24 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=0, Y=0, Z=1  
 - **Roll**: 0°  
 
-![Default Blender Root](images/skeleton-root-bone/default_blender_root.png)
+![Default Blender Root](images/skeleton-root-bone/default_blender_root.webp)
 
 
 ### Result in Unreal Engine
 **Standard FBX**:  
   - Rotation: (Pitch=0.0, Yaw=0.0, Roll=90.0)  
 
-  ![Standard FBX](images/skeleton-root-bone/standard_fbx_result.png)
+  ![Standard FBX](images/skeleton-root-bone/standard_fbx_result.webp)
 
 **Custom FBX**:  
   - Rotation: (Pitch=90.0, Yaw=-90.0, Roll=-90.0)  
 
-  ![Custom FBX](images/skeleton-root-bone/custom_fbx_result.png)
+  ![Custom FBX](images/skeleton-root-bone/custom_fbx_result.webp)
 
 **Standard glTF 2.0 (Recommended)**:
   - Rotation: (Pitch=0.0, Yaw=-00.0, Roll=0.0)  
 
-  ![Custom FBX](images/skeleton-root-bone/standard_gltf_result.png)
+  ![Custom FBX](images/skeleton-root-bone/standard_gltf_result.webp)
 
 
 
@@ -36,7 +36,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=0, Y=1, Z=0  
 - **Roll**: 0°  
 
-![Standard FBX Root at Zero](images/skeleton-root-bone/standard_fbx_root_zero.png)
+![Standard FBX Root at Zero](images/skeleton-root-bone/standard_fbx_root_zero.webp)
 
 
 ## Get Root at Zero (Custom FBX)
@@ -44,7 +44,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 - **Tail**: X=1, Y=0, Z=0  
 - **Roll**: 90°  
 
-![Custom FBX Root at Zero](images/skeleton-root-bone/custom_fbx_root_zero.png)
+![Custom FBX Root at Zero](images/skeleton-root-bone/custom_fbx_root_zero.webp)
 
 
 ## Get Root at Zero (Standard glTF 2.0 (Recommended))
@@ -59,7 +59,7 @@ Below are some presets to help you position the root bone correctly in Blender:
 By default, Blender's standard FBX I/O API exports the armature object as a root bone.  
 This addon removes the armature root bone by default. You can modify this behavior in the Addon Preferences:
 
-![Addon Preferences](images/skeleton-root-bone/addon_preferences_root_bone.png)
+![Addon Preferences](images/skeleton-root-bone/addon_preferences_root_bone.webp)
 
 You can also specify the desired root bone name and scale.  
 **Warning**: If the root bone is named "Armature," Unreal Engine will remove it.

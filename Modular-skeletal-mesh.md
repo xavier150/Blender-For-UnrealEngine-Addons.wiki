@@ -8,10 +8,10 @@ Export one skeletal mesh for every child meshes of the armature.
 1. In Object -> General -> Modular Skeletal Mesh.
 2. Set "Modular Skeletal Mesh Mode" to Every Mesh  
 
-![image](images/modular-skeletal-mesh/modular_every_mesh_config.png)
+![image](images/modular-skeletal-mesh/modular_every_mesh_config.webp)
 
 Export and here the result:  
-![image](images/modular-skeletal-mesh/modular_every_mesh_result.png)
+![image](images/modular-skeletal-mesh/modular_every_mesh_result.webp)
 
 
 
@@ -24,10 +24,10 @@ Export specified mesh parts.
 
 The Category property lets you assign categories to modular skeletal mesh items in the Blender UI.
 
-![image](images/modular-skeletal-mesh/modular_specified_parts_config.png)
+![image](images/modular-skeletal-mesh/modular_specified_parts_config.webp)
 
 Export and here the result:  
-![image](images/modular-skeletal-mesh/modular_specified_parts_result.png)
+![image](images/modular-skeletal-mesh/modular_specified_parts_result.webp)
 
 ## Notes
 - For community support and discussions, join the discord [BleuRaven Side Projects](https://discord.com/invite/XuYeGCFtxa).

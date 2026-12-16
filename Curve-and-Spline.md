@@ -5,7 +5,7 @@ You can use copy/paste
 You can copy/paste splines and curves with the buttons: 
 - "Copy active spline for Unreal" or "Copy selected spline(s) for Unreal"  
 - Use CTRL+V in Unreal actor components to paste it as a component. You can also paste it in a Blueprint actor.
-![Copy Spline Button](images/curve-spline/copy_spline_button.png)
+![Copy Spline Button](images/curve-spline/copy_spline_button.webp)
 
 ## Notes
  - Bezier and Poly curves work natively in Unreal Engine, but NURBS curves will be resampled.
@@ -14,13 +14,13 @@ So if you can, I recommend not using NURBS curves to avoid altering the optimiza
 
 Bezier in Blender|NURBS curves in Blender|Poly curves in Blender
 :-------------------------:|:-------------------------:|:-------------------------:
-![Bezier Blender](images/curve-spline/bezier_blender.png)|![NURBS Blender](images/curve-spline/nurbs_blender.png)|![Poly Curves Blender](images/curve-spline/poly_curves_blender.png)
+![Bezier Blender](images/curve-spline/bezier_blender.webp)|![NURBS Blender](images/curve-spline/nurbs_blender.webp)|![Poly Curves Blender](images/curve-spline/poly_curves_blender.webp)
 Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engine
-![Bezier Unreal](images/curve-spline/bezier_unreal.png)|![NURBS Unreal](images/curve-spline/nurbs_unreal.png)|![Poly Curves Unreal](images/curve-spline/poly_curves_unreal.png)
+![Bezier Unreal](images/curve-spline/bezier_unreal.webp)|![NURBS Unreal](images/curve-spline/nurbs_unreal.webp)|![Poly Curves Unreal](images/curve-spline/poly_curves_unreal.webp)
 
 - The addon cannot calculate the constant length with the same precision as in Unreal Engine.  
     So I recommend you to calculate it with a simple edit as in this gif:
-![Simple Spline Edit](images/curve-spline/simple_spline_edit.gif)
+![Simple Spline Edit](images/curve-spline/simple_spline_edit.webp)
 
 
 ## Example Files
@@ -28,6 +28,6 @@ Bezier in Unreal Engine|NURBS curves in Unreal Engine|Poly curves in Unreal Engi
 
 You can find other files in the example files repository: [Example files repository](https://github.com/xavier150/Blender-For-UnrealEngine-Examples)
 
-![Asset Example Splines](images/curve-spline/asset_example_splines.png)
+![Asset Example Splines](images/curve-spline/asset_example_splines.webp)
 
 

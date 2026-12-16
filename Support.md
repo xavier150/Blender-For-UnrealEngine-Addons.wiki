@@ -5,9 +5,9 @@ This addon is open source and is maintained by your donations and support. <3
 - You can buy me a coffee on Paypal: BleuRavenPro@gmail.com <3
 - Buy the addon on [SuperHiveMarket](https://superhivemarket.com/products/blender-for-unreal-engine) or [Gumroad](https://gumroad.com/l/blenderforunreal)  
 - You can share your feelings on the addons pages :3  
-![image](images/support/support_paypal.png)
-![image](images/support/support_superhivemarket.png)
-![image](images/support/support_gumroad.png)
+![image](images/support/support_paypal.webp)
+![image](images/support/support_superhivemarket.webp)
+![image](images/support/support_gumroad.webp)
 
 
 

@@ -7,8 +7,8 @@ The number of UV maps you can use is limited.
 
 ## Geometry Node UV
 Since v0.4 update it now possible to export Geometry Node attribute as Uv!  
-![image](images/uv-maps/geometry_node_uv_1.png)
-![image](images/uv-maps/geometry_node_uv_2.png)
+![image](images/uv-maps/geometry_node_uv_1.webp)
+![image](images/uv-maps/geometry_node_uv_2.webp)
 
 
 
@@ -17,15 +17,15 @@ You can correct extreme UV for better quality in Unreal Engine.
 This is useful if you use UVProject Modifier in Blender.
 
 With correct button in Tools > UV Map  
-![Fix Extreme UV Scale button](images/uv-maps/fix_extreme_uv_scale_button.png)
+![Fix Extreme UV Scale button](images/uv-maps/fix_extreme_uv_scale_button.webp)
 
 With auto correct at export (Makes export slower))  
-![image](images/uv-maps/auto_correct_uv_export.png)
+![image](images/uv-maps/auto_correct_uv_export.webp)
 
 Result  
-![image](images/uv-maps/uv_correction_result.png)
+![image](images/uv-maps/uv_correction_result.webp)
 
-<img src="images/uv-maps/export_asset_doc_uv_corrected.jpg">
+<img src="images/uv-maps/export_asset_doc_uv_corrected.webp">
 
 ## Notes
 - UE Docs: [Understanding Lightmapping in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-uv-channels-with-static-meshes-in-unreal-engine)

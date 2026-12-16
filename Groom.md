@@ -4,4 +4,4 @@
 ...
 
 # Import Groom Simulation Without Python
-![Import Groom Simulation](images/groom/import_groom_simulation.png)
+![Import Groom Simulation](images/groom/import_groom_simulation.webp)

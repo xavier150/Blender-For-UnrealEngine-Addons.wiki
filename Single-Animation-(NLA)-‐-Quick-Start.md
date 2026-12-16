@@ -23,9 +23,9 @@ Starting with version 4.4.9, per-object NLA settings include an export prefix an
 ## Export
 1. In the export panel click on "Export For Unreal Engine" 
 2. Copy import script with "Copy import script (Assets)"  
-![image](images/static-mesh-quick-start/copy_import_script_assets.png)  
+![image](images/static-mesh-quick-start/copy_import_script_assets.webp)
 3. In Unreal Engine paste with Ctrl+V in console and press enter.  
-![image](images/static-mesh-quick-start/ue_paste_import_script.png)
+![image](images/static-mesh-quick-start/ue_paste_import_script.webp)
   
 <!-- Image to add -->
 
