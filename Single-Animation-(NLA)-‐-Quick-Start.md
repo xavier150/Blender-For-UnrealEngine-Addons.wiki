@@ -17,6 +17,8 @@ If you use advanced animation with NLA, you can use the NLA export. (One animati
 5. In NLA Properties set "Export NLA" to True to enable the export from NLA.
 6. You can also set the "NLA Export Name". (In general I recomend to use the blender file name.)
 
+Starting with version 4.4.9, per-object NLA settings include an export prefix and a naming choice: Custom, File Name, or Scene Name. NLA glTF exports also have an option to include object transforms; it is disabled by default.
+
 
 ## Export
 1. In the export panel click on "Export For Unreal Engine" 

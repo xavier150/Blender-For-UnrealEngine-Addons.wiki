@@ -32,5 +32,21 @@ To know the properties and operators of the addon, you can enable the developer 
 Then in the buttons you can right click -> "Copy Python Command" to have the python command for the button you want to use.  
 And for the properties: right click -> "Copy Full Data Path" to have the data path of the property you want to use.
 
-For the moment I don't have a true API.  
-If you have some tips and suggestions don't hesitate to contact me.
+## Operators for external scripts
+
+Version 4.4.9 adds operators that can be called from external Python scripts:
+
+```python
+# Check for potential issues without opening the popup
+bpy.ops.object.checkpotentialissues(show_popup=False)
+
+# Print the absolute paths used by the Unreal import scripts
+bpy.ops.object.print_import_asset_data_path()
+bpy.ops.object.print_import_asset_script_path()
+
+# Print import paths or preview the planned export and Unreal import paths as JSON
+bpy.ops.object.get_export_paths()
+bpy.ops.object.preview_export_paths()
+```
+
+`get_export_paths()` prints both import file paths as JSON. `preview_export_paths()` prints the planned asset export and Unreal import paths as JSON.

@@ -7,7 +7,7 @@ The add-on is compatible from Blender 2.8 up to the latest versions.
 
 ----------
 ### Which Unreal Engine versions are supported?
-It works with Unreal Engine 4 and 5. For Python import scripts, support starts from Unreal Engine 4.26.
+Version 4.4.9 supports Unreal Engine 4.26 through 5.9. For Python import scripts, support starts from Unreal Engine 4.26.
 
 ----------
 ### What types of assets can I export?

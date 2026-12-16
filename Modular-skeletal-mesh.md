@@ -22,6 +22,8 @@ Export specified mesh parts.
 3. Click on the first [+] button to add a new part.
 4. Click on the second [+] button to add a new object or collection to your part.  
 
+The Category property lets you assign categories to modular skeletal mesh items in the Blender UI.
+
 ![image](images/modular-skeletal-mesh/modular_specified_parts_config.png)
 
 Export and here the result:  

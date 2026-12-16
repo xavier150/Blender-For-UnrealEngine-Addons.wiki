@@ -6,8 +6,10 @@
 
 | Version | Supported Blender Range | Supported Unreal Range | Release Post |
 |---------|------------------------|------------------------|--------------|
-| v4.4.8  | Blender 2.8 - 5.2 | UE4.26 to UE5.8 | **[Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.4.8)** |
+| v4.4.9  | Blender 2.8 - 5.3 | UE4.26 to UE5.9 | **[Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v4.4.9)** |
 | v2.3.3  | Blender 2.6 - 2.7 | UE4.0 to UE4.27 | [Release](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases/tag/v.0.2.3d) |
+
+Version 4.4.9 is the last release to support the custom FBX format. FBX is currently the default export format; future versions will support standard FBX and glTF, with glTF becoming the default wherever available.
 
 
 Or previous versions: [Releases page](https://github.com/xavier150/Blender-For-UnrealEngine-Addons/releases)
